@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "slug": "03-first-person-sky",
+  "title": "Episode 3 — 1st-Person Rotating-Sky View & Classic Mode",
+  "projectName": "Chromatic Invaders",
+  "generatedAt": "2026-12-13T22:36:08.953Z",
+  "clockOriginEpochMs": 1797201307875,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 56560,
+    "rawVideoDurationMs": 56040
+  },
+  "segments": {
+    "introSplash": {
+      "startMs": 6,
+      "endMs": 2589,
+      "durationMs": 2583,
+      "label": "1st-Person Rotating-Sky View"
+    },
+    "gameplay": {
+      "startMs": 2589,
+      "endMs": 51163,
+      "durationMs": 48574,
+      "label": "gameplay"
+    },
+    "outroSplash": {
+      "startMs": 51163,
+      "endMs": 55056,
+      "durationMs": 3893,
+      "label": "Explore Chromatic Invaders"
+    },
+    "sections": [
+      {
+        "title": "Episode 3: Seamless Orbital to 1st-Person Rotating Sky and Classic Arcade mode",
+        "status": "passed",
+        "startMs": 0,
+        "endMs": 55057,
+        "durationMs": 55196
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "splash_intro",
+      "label": "1st-Person Rotating-Sky View",
+      "startMs": 6,
+      "endMs": 2589,
+      "box": {
+        "x": 163.5,
+        "y": 304.4,
+        "width": 1113,
+        "height": 406.2,
+        "normX": 0.1136,
+        "normY": 0.3044,
+        "normWidth": 0.7729,
+        "normHeight": 0.4062
+      },
+      "data": {
+        "badge": "Episode 3",
+        "title": "1st-Person Rotating-Sky View",
+        "subtitle": "Watch the night sky, invaders, and gravity lenses rotate overhead as you orbit.",
+        "commands": [
+          "Toggle View (V)",
+          "Rotating Sky Dome",
+          "360° Mini-Radar",
+          "Classic Arcade Mode"
+        ],
+        "theme": "system"
+      },
+      "id": 1,
+      "durationMs": 2583
+    },
+    {
+      "kind": "click",
+      "label": "btn-primary",
+      "startMs": 4519,
+      "endMs": 5049,
+      "point": {
+        "x": 720,
+        "y": 647.8,
+        "normX": 0.5,
+        "normY": 0.6478
+      },
+      "box": {
+        "x": 636.5,
+        "y": 626.8,
+        "width": 167,
+        "height": 42,
+        "normX": 0.442,
+        "normY": 0.6268,
+        "normWidth": 0.116,
+        "normHeight": 0.042
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-primary",
+        "className": "btn-primary",
+        "text": "Launch Defense"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 2786
+      },
+      "id": 2,
+      "durationMs": 530
+    },
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 5064,
+      "endMs": 12344,
+      "durationMs": 7280,
+      "data": {
+        "cueIndex": 1,
+        "text": "Press V or click the View button at any moment to drop onto the planet surface in First-Person Rotating-Sky View.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 3
+    },
+    {
+      "kind": "click",
+      "label": "btn-view",
+      "startMs": 5930,
+      "endMs": 6509,
+      "point": {
+        "x": 1004.8,
+        "y": 24,
+        "normX": 0.6977,
+        "normY": 0.024
+      },
+      "box": {
+        "x": 951.4,
+        "y": 8,
+        "width": 106.7,
+        "height": 32,
+        "normX": 0.6607,
+        "normY": 0.008,
+        "normWidth": 0.0741,
+        "normHeight": 0.032
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-view",
+        "className": "btn-subtle",
+        "text": "View: Orbital"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 5064
+      },
+      "id": 4,
+      "durationMs": 579
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 12812,
+      "endMs": 22812,
+      "durationMs": 10000,
+      "data": {
+        "cueIndex": 2,
+        "text": "As you orbit around the planet, the entire starfield, meridian sky grid, approaching invader shells, and gravitational lensing rings rotate smoothly overhead.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 5
+    },
+    {
+      "kind": "screenshot",
+      "label": "fpv-rotating-sky",
+      "startMs": 23274,
+      "endMs": 23826,
+      "data": {
+        "slug": "fpv-rotating-sky",
+        "narrative": "1st-Person View: rotating meridian sky dome, horizon banking, and descending invaders.",
+        "imageRelPath": "screenshots/01-fpv-rotating-sky.png",
+        "index": 1
+      },
+      "id": 6,
+      "durationMs": 552
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 23826,
+      "endMs": 32306,
+      "durationMs": 8480,
+      "data": {
+        "cueIndex": 3,
+        "text": "A compact 360-degree polar mini-radar in the lower right keeps track of rear-hemisphere threats so you are never blindsided.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 7
+    },
+    {
+      "kind": "screenshot",
+      "label": "fpv-radar-action",
+      "startMs": 32767,
+      "endMs": 33073,
+      "data": {
+        "slug": "fpv-radar-action",
+        "narrative": "1st-Person View with 360-degree polar mini-radar and glowing gravity pod overhead.",
+        "imageRelPath": "screenshots/02-fpv-radar-action.png",
+        "index": 2
+      },
+      "id": 8,
+      "durationMs": 306
+    },
+    {
+      "kind": "narration",
+      "label": "cue-4",
+      "startMs": 33073,
+      "endMs": 41953,
+      "durationMs": 8880,
+      "data": {
+        "cueIndex": 4,
+        "text": "Want pure retro nostalgia? Switch to Classic Arcade mode for a flat horizontal formation with the same live colors, audio, and deflectors.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 9
+    },
+    {
+      "kind": "screenshot",
+      "label": "classic-arcade-mode",
+      "startMs": 42419,
+      "endMs": 42622,
+      "data": {
+        "slug": "classic-arcade-mode",
+        "narrative": "Classic Arcade mode with flat horizontal invader march and Chromatic styling.",
+        "imageRelPath": "screenshots/03-classic-arcade-mode.png",
+        "index": 3
+      },
+      "id": 10,
+      "durationMs": 203
+    },
+    {
+      "kind": "narration",
+      "label": "cue-5",
+      "startMs": 42622,
+      "endMs": 50702,
+      "durationMs": 8080,
+      "data": {
+        "cueIndex": 5,
+        "text": "Whether you command from orbit, defend beneath the rotating sky, or play Classic mode, the simulation stays seamlessly unified.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 11
+    },
+    {
+      "kind": "splash_outro",
+      "label": "Explore Chromatic Invaders",
+      "startMs": 51163,
+      "endMs": 55056,
+      "box": {
+        "x": 168.4,
+        "y": 245.9,
+        "width": 1103.2,
+        "height": 544.2,
+        "normX": 0.1169,
+        "normY": 0.2459,
+        "normWidth": 0.7661,
+        "normHeight": 0.5442
+      },
+      "data": {
+        "heading": "Explore Chromatic Invaders",
+        "repoUrl": "https://games.cognotik.com/games/chromatic-invaders/",
+        "installCmd": "python3 -m http.server 8766",
+        "theme": "newGame",
+        "qrBox": {
+          "x": 949.5,
+          "y": 373.2,
+          "width": 253.2,
+          "height": 279.9,
+          "normX": 0.6593,
+          "normY": 0.3732,
+          "normWidth": 0.1758,
+          "normHeight": 0.2799
+        }
+      },
+      "id": 12,
+      "durationMs": 3893
+    }
+  ]
+}

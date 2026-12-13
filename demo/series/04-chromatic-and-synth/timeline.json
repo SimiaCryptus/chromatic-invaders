@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 1,
+  "slug": "04-chromatic-and-synth",
+  "title": "Episode 4 — Live Chromatic Spectrum & Adaptive Synth",
+  "projectName": "Chromatic Invaders",
+  "generatedAt": "2026-12-13T22:37:34.790Z",
+  "clockOriginEpochMs": 1797201382060,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 64160,
+    "rawVideoDurationMs": 63640
+  },
+  "segments": {
+    "introSplash": {
+      "startMs": 3,
+      "endMs": 2561,
+      "durationMs": 2558,
+      "label": "Chromatic Spectrum & Adaptive Synth"
+    },
+    "gameplay": {
+      "startMs": 2561,
+      "endMs": 59825,
+      "durationMs": 57264,
+      "label": "gameplay"
+    },
+    "outroSplash": {
+      "startMs": 59825,
+      "endMs": 63709,
+      "durationMs": 3884,
+      "label": "Explore Chromatic Invaders"
+    },
+    "sections": [
+      {
+        "title": "Episode 4: Spectrum palette switching, Lock Theme, live Tartlet Synth drawer, and Help",
+        "status": "passed",
+        "startMs": 0,
+        "endMs": 63710,
+        "durationMs": 63810
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "splash_intro",
+      "label": "Chromatic Spectrum & Adaptive Synth",
+      "startMs": 3,
+      "endMs": 2561,
+      "box": {
+        "x": 164.3,
+        "y": 275.2,
+        "width": 1111.5,
+        "height": 467.9,
+        "normX": 0.1141,
+        "normY": 0.2752,
+        "normWidth": 0.7718,
+        "normHeight": 0.4679
+      },
+      "data": {
+        "badge": "Episode 4",
+        "title": "Chromatic Spectrum & Adaptive Synth",
+        "subtitle": "Explore 11 OKLab ThemeCAD palettes, Lock Theme, and live Tartlet procedural music.",
+        "commands": [
+          "Spectrum Palettes",
+          "Lock Theme",
+          "Live Tartlet Synth",
+          "Help & URL Sync"
+        ],
+        "theme": "system"
+      },
+      "id": 1,
+      "durationMs": 2558
+    },
+    {
+      "kind": "click",
+      "label": "btn-primary",
+      "startMs": 4730,
+      "endMs": 5399,
+      "point": {
+        "x": 720,
+        "y": 647.8,
+        "normX": 0.5,
+        "normY": 0.6478
+      },
+      "box": {
+        "x": 636.5,
+        "y": 626.8,
+        "width": 167,
+        "height": 42,
+        "normX": 0.442,
+        "normY": 0.6268,
+        "normWidth": 0.116,
+        "normHeight": 0.042
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-primary",
+        "className": "btn-primary",
+        "text": "Launch Defense"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 2744
+      },
+      "id": 2,
+      "durationMs": 669
+    },
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 6369,
+      "endMs": 15089,
+      "durationMs": 8720,
+      "data": {
+        "cueIndex": 1,
+        "text": "Like every title in the Chromatic family, Chromatic Invaders pairs eleven OKLab ThemeCAD palettes with a live procedural Tartlet synthesizer.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 3
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 15545,
+      "endMs": 25465,
+      "durationMs": 9920,
+      "data": {
+        "cueIndex": 2,
+        "text": "Open Spectrum in the top bar to jump between palettes such as Amber CRT, Rosewood, or Hardcore Mode, or lock a favorite theme to disable live drift.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 4
+    },
+    {
+      "kind": "click",
+      "label": "Spectrum",
+      "startMs": 16377,
+      "endMs": 16826,
+      "point": {
+        "x": 1345.2,
+        "y": 24,
+        "normX": 0.9342,
+        "normY": 0.024
+      },
+      "box": {
+        "x": 1302.4,
+        "y": 8,
+        "width": 85.6,
+        "height": 32,
+        "normX": 0.9044,
+        "normY": 0.008,
+        "normWidth": 0.0595,
+        "normHeight": 0.032
+      },
+      "target": {
+        "tag": "summary",
+        "className": "btn-subtle",
+        "text": "Spectrum"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 15545
+      },
+      "id": 5,
+      "durationMs": 449
+    },
+    {
+      "kind": "click",
+      "label": "Amber Crt",
+      "startMs": 17723,
+      "endMs": 18199,
+      "point": {
+        "x": 1278,
+        "y": 285.5,
+        "normX": 0.8875,
+        "normY": 0.2855
+      },
+      "box": {
+        "x": 1179,
+        "y": 390,
+        "width": 198,
+        "height": 29,
+        "normX": 0.8188,
+        "normY": 0.39,
+        "normWidth": 0.1375,
+        "normHeight": 0.029
+      },
+      "target": {
+        "tag": "button",
+        "className": "theme-option",
+        "text": "Amber Crt"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 16848
+      },
+      "id": 6,
+      "durationMs": 476
+    },
+    {
+      "kind": "click",
+      "label": "toggle-lock-theme",
+      "startMs": 19052,
+      "endMs": 19451,
+      "point": {
+        "x": 1189.5,
+        "y": 66.5,
+        "normX": 0.826,
+        "normY": 0.0665
+      },
+      "box": {
+        "x": 1183,
+        "y": 60,
+        "width": 13,
+        "height": 13,
+        "normX": 0.8215,
+        "normY": 0.06,
+        "normWidth": 0.009,
+        "normHeight": 0.013
+      },
+      "target": {
+        "tag": "input",
+        "id": "toggle-lock-theme"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 18199
+      },
+      "id": 7,
+      "durationMs": 399
+    },
+    {
+      "kind": "screenshot",
+      "label": "spectrum-amber-crt",
+      "startMs": 25931,
+      "endMs": 26238,
+      "data": {
+        "slug": "spectrum-amber-crt",
+        "narrative": "Spectrum dropdown with Amber CRT palette selected and Lock Theme enabled.",
+        "imageRelPath": "screenshots/01-spectrum-amber-crt.png",
+        "index": 1
+      },
+      "id": 8,
+      "durationMs": 307
+    },
+    {
+      "kind": "click",
+      "label": "Spectrum",
+      "startMs": 27872,
+      "endMs": 28356,
+      "point": {
+        "x": 1345.2,
+        "y": 24,
+        "normX": 0.9342,
+        "normY": 0.024
+      },
+      "box": {
+        "x": 1302.4,
+        "y": 8,
+        "width": 85.6,
+        "height": 32,
+        "normX": 0.9044,
+        "normY": 0.008,
+        "normWidth": 0.0595,
+        "normHeight": 0.032
+      },
+      "target": {
+        "tag": "summary",
+        "className": "btn-subtle",
+        "text": "Spectrum"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 26238
+      },
+      "id": 9,
+      "durationMs": 484
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 28356,
+      "endMs": 37716,
+      "durationMs": 9360,
+      "data": {
+        "cueIndex": 3,
+        "text": "Click Synth to open the live Tartlet player and watch the accelerating four-note heartbeat bassline, sky pad, and gravity hum respond in real time.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 10
+    },
+    {
+      "kind": "click",
+      "label": "btn-audio-drawer",
+      "startMs": 29947,
+      "endMs": 30540,
+      "point": {
+        "x": 1264,
+        "y": 24,
+        "normX": 0.8778,
+        "normY": 0.024
+      },
+      "box": {
+        "x": 1233.7,
+        "y": 8,
+        "width": 60.7,
+        "height": 32,
+        "normX": 0.8567,
+        "normY": 0.008,
+        "normWidth": 0.0422,
+        "normHeight": 0.032
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-audio-drawer",
+        "className": "btn-subtle",
+        "text": "Synth"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 28356
+      },
+      "id": 11,
+      "durationMs": 593
+    },
+    {
+      "kind": "screenshot",
+      "label": "live-tartlet-synth",
+      "startMs": 38178,
+      "endMs": 38651,
+      "data": {
+        "slug": "live-tartlet-synth",
+        "narrative": "Live Tartlet procedural soundtrack drawer.",
+        "imageRelPath": "screenshots/02-live-tartlet-synth.png",
+        "index": 2
+      },
+      "id": 12,
+      "durationMs": 473
+    },
+    {
+      "kind": "click",
+      "label": "btn-close-audio",
+      "startMs": 40405,
+      "endMs": 40892,
+      "point": {
+        "x": 1384,
+        "y": 835.6,
+        "normX": 0.9611,
+        "normY": 0.8356
+      },
+      "box": {
+        "x": 1355.1,
+        "y": 819.6,
+        "width": 57.9,
+        "height": 32,
+        "normX": 0.941,
+        "normY": 0.8196,
+        "normWidth": 0.0402,
+        "normHeight": 0.032
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-close-audio",
+        "className": "btn-subtle",
+        "text": "Close"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 38651
+      },
+      "id": 13,
+      "durationMs": 487
+    },
+    {
+      "kind": "narration",
+      "label": "cue-4",
+      "startMs": 40892,
+      "endMs": 49292,
+      "durationMs": 8400,
+      "data": {
+        "cueIndex": 4,
+        "text": "Press question mark anytime for the quick-reference controls modal, and share your exact mode, view, and starting wave right from the page URL.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 14
+    },
+    {
+      "kind": "click",
+      "label": "btn-help",
+      "startMs": 42545,
+      "endMs": 43150,
+      "point": {
+        "x": 1411,
+        "y": 24,
+        "normX": 0.9799,
+        "normY": 0.024
+      },
+      "box": {
+        "x": 1396,
+        "y": 8,
+        "width": 30,
+        "height": 32,
+        "normX": 0.9694,
+        "normY": 0.008,
+        "normWidth": 0.0208,
+        "normHeight": 0.032
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-help",
+        "className": "btn-subtle btn-icon",
+        "ariaLabel": "Help and Keyboard Shortcuts",
+        "text": "?"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 40892
+      },
+      "id": 15,
+      "durationMs": 605
+    },
+    {
+      "kind": "screenshot",
+      "label": "help-modal",
+      "startMs": 49765,
+      "endMs": 50269,
+      "data": {
+        "slug": "help-modal",
+        "narrative": "Controls and orbital tactics reference modal.",
+        "imageRelPath": "screenshots/03-help-modal.png",
+        "index": 3
+      },
+      "id": 16,
+      "durationMs": 504
+    },
+    {
+      "kind": "click",
+      "label": "btn-close-help",
+      "startMs": 51913,
+      "endMs": 52320,
+      "point": {
+        "x": 930,
+        "y": 348.6,
+        "normX": 0.6459,
+        "normY": 0.3486
+      },
+      "box": {
+        "x": 901.1,
+        "y": 332.6,
+        "width": 57.9,
+        "height": 32,
+        "normX": 0.6258,
+        "normY": 0.3326,
+        "normWidth": 0.0402,
+        "normHeight": 0.032
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-close-help",
+        "className": "btn-subtle",
+        "text": "Close"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 50269
+      },
+      "id": 17,
+      "durationMs": 407
+    },
+    {
+      "kind": "narration",
+      "label": "cue-5",
+      "startMs": 52320,
+      "endMs": 59360,
+      "durationMs": 7040,
+      "data": {
+        "cueIndex": 5,
+        "text": "Open Chromatic Invaders in any browser — no installs, no accounts, just orbit, curve, and defend.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 18
+    },
+    {
+      "kind": "splash_outro",
+      "label": "Explore Chromatic Invaders",
+      "startMs": 59825,
+      "endMs": 63709,
+      "box": {
+        "x": 168.4,
+        "y": 245.9,
+        "width": 1103.2,
+        "height": 544.2,
+        "normX": 0.1169,
+        "normY": 0.2459,
+        "normWidth": 0.7661,
+        "normHeight": 0.5442
+      },
+      "data": {
+        "heading": "Explore Chromatic Invaders",
+        "repoUrl": "https://games.cognotik.com/games/chromatic-invaders/",
+        "installCmd": "python3 -m http.server 8766",
+        "theme": "amberCrt",
+        "qrBox": {
+          "x": 948.5,
+          "y": 378.6,
+          "width": 252.2,
+          "height": 278.8,
+          "normX": 0.6587,
+          "normY": 0.3786,
+          "normWidth": 0.1751,
+          "normHeight": 0.2788
+        }
+      },
+      "id": 19,
+      "durationMs": 3884
+    }
+  ]
+}

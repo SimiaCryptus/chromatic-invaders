@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "slug": "03-first-person-sky",
+  "title": "Episode 3 — 1st-Person Rotating-Sky View & Classic Mode",
+  "projectName": "Chromatic Invaders",
+  "generatedAt": "2026-12-13T22:36:08.955Z",
+  "stats": {
+    "sectionsTotal": 1,
+    "sectionsPassed": 1,
+    "sectionsFailed": 0,
+    "screenshots": 3
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "ttsProvider": "elevenlabs",
+    "ttsVoice": "eVbXsk380msCd98VvvmQ",
+    "ttsModel": "eleven_v4",
+    "durationSec": 56.56,
+    "cueCount": 5
+  },
+  "timelineRelPath": "timeline.json",
+  "sections": [
+    {
+      "title": "Episode 3: Seamless Orbital to 1st-Person Rotating Sky and Classic Arcade mode",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "1st-Person View: rotating meridian sky dome, horizon banking, and descending invaders.",
+          "imageRelPath": "screenshots/01-fpv-rotating-sky.png",
+          "alt": "1st-Person View: rotating meridian sky dome, horizon banking, and descending invaders."
+        },
+        {
+          "kind": "screenshot",
+          "text": "1st-Person View with 360-degree polar mini-radar and glowing gravity pod overhead.",
+          "imageRelPath": "screenshots/02-fpv-radar-action.png",
+          "alt": "1st-Person View with 360-degree polar mini-radar and glowing gravity pod overhead."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Classic Arcade mode with flat horizontal invader march and Chromatic styling.",
+          "imageRelPath": "screenshots/03-classic-arcade-mode.png",
+          "alt": "Classic Arcade mode with flat horizontal invader march and Chromatic styling."
+        }
+      ],
+      "durationMs": 55196
+    }
+  ]
+}

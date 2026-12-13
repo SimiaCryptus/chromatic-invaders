@@ -1,0 +1,103 @@
+// Chromatic Invaders — Planetary Synthwave Arcade Soundtrack (D minor, 122 BPM)
+setcpm(122 / 4);
+
+// --- Global adaptive parameters ---
+const filterHz = param('cutoff', 1150, 350, 4400);
+const spaceAmt = param('space', 0.28, 0.08, 0.78);
+const energyLvl = param('energy', 0.42, 0.15, 0.95);
+const tensionLvl = param('tension', 0.22, 0.1, 0.92);
+const leadPan = param('leadPan', 0.5, 0.12, 0.88);
+const leadDetune = param('leadDetune', 4, 0, 32);
+const leadPly = param('leadPly', 1, 1, 2);
+const gravGain = param('gravGain', 0.0, 0.0, 0.36);
+
+// --- Backing drums (orbit 0) ---
+drums: stack(
+  s('bd*4').curve('soft').drive(5).gain(0.54),
+  s('~ sd ~ sd').room(0.38).size(0.55).gain(0.4),
+  s('hh*16').hpf(7400).gain('[.16 .07 .13 .07]*4')
+)
+  .orbit(0)
+  .every(8, (p) => p.within(0.75, 1, (x) => x.ply(2)));
+
+// --- Iconic 4-note descending Space Invaders heartbeat bass (D minor) ---
+heartbeat: note('<[d2 c2 bb1 a1]*2 [g1 a1 bb1 a1]*2>')
+  .s('sawtooth')
+  .orbit(0)
+  .lpf(filterHz)
+  .lpq(3.4)
+  .lpenv(1.7)
+  .lpdecay(0.12)
+  .attack(0.004)
+  .decay(0.14)
+  .sustain(0.22)
+  .release(0.08)
+  .gain(0.44);
+
+// --- Wide orbital sky pad (opens up in 1st-Person View via spaceAmt) ---
+skyPad: note('<[d3,f3,a3,c4] [bb2,d3,f3,a3] [g2,bb2,d3,f3] [a2,c#3,e3,g3]>')
+  .s('sawtooth')
+  .unison(3)
+  .detune(12)
+  .orbit(0)
+  .lpf(1600)
+  .attack(0.2)
+  .sustain(0.72)
+  .release(0.9)
+  .room(spaceAmt)
+  .size(0.78)
+  .gain(0.16)
+  .slow(2);
+
+// --- Tension laser arpeggio ---
+tension: n('<0 3 7 10 7 3 5 2>*2')
+  .scale('D4:minor')
+  .s('square')
+  .pw(0.24)
+  .orbit(0)
+  .lpf(filterHz)
+  .room(spaceAmt)
+  .attack(0.004)
+  .decay(0.09)
+  .sustain(0.05)
+  .release(0.11)
+  .gain(tensionLvl)
+  .velocity(0.42)
+  .slow(2);
+
+// --- Orbital lead responding to angular velocity (pan/detune) and combos ---
+lead: n('0 3 5 7 10 7 5 3')
+  .iter(4)
+  .scale('D4:minor')
+  .ply(leadPly)
+  .s('triangle')
+  .timbre('glass')
+  .orbit(1)
+  .detune(leadDetune)
+  .pan(leadPan)
+  .lpf(filterHz)
+  .room(spaceAmt)
+  .delay(0.24)
+  .delaytime(0.1875)
+  .delayfeedback(0.32)
+  .attack(0.004)
+  .decay(0.14)
+  .sustain(0.08)
+  .release(0.14)
+  .gain(energyLvl)
+  .velocity(0.38);
+
+// --- Gravitational deflector sub-harmonic hum ---
+gravityHum: note('<d1 a1>')
+  .s('sine')
+  .fm(2.2)
+  .fmh(1.5)
+  .orbit(2)
+  .lpf(420)
+  .room(0.45)
+  .attack(0.12)
+  .sustain(0.8)
+  .release(0.35)
+  .gain(gravGain)
+  .slow(2);
+

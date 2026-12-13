@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "slug": "01-first-orbit",
+  "title": "Episode 1 — First Orbit & Orbital Curveballs",
+  "projectName": "Chromatic Invaders",
+  "generatedAt": "2026-12-13T22:38:53.186Z",
+  "clockOriginEpochMs": 1797201464447,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 64200,
+    "rawVideoDurationMs": 63680
+  },
+  "segments": {
+    "introSplash": {
+      "startMs": 10,
+      "endMs": 2536,
+      "durationMs": 2526,
+      "label": "First Orbit & Orbital Curveballs"
+    },
+    "gameplay": {
+      "startMs": 2536,
+      "endMs": 58921,
+      "durationMs": 56385,
+      "label": "gameplay"
+    },
+    "outroSplash": {
+      "startMs": 58921,
+      "endMs": 62806,
+      "durationMs": 3885,
+      "label": "Explore Chromatic Invaders"
+    },
+    "sections": [
+      {
+        "title": "Episode 1: Title screen, orbital curveballs, anchor brake sniping, and pause flow",
+        "status": "passed",
+        "startMs": 0,
+        "endMs": 62809,
+        "durationMs": 62849
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "splash_intro",
+      "label": "First Orbit & Orbital Curveballs",
+      "startMs": 10,
+      "endMs": 2536,
+      "box": {
+        "x": 165.1,
+        "y": 308.5,
+        "width": 1109.7,
+        "height": 405,
+        "normX": 0.1147,
+        "normY": 0.3085,
+        "normWidth": 0.7706,
+        "normHeight": 0.405
+      },
+      "data": {
+        "badge": "Episode 1",
+        "title": "First Orbit & Orbital Curveballs",
+        "subtitle": "Defend a 360-degree planet with tangential shot physics and anchor braking.",
+        "commands": [
+          "Launch Defense",
+          "Orbital Curveballs",
+          "Anchor Brake",
+          "Pause & Resume"
+        ],
+        "theme": "system"
+      },
+      "id": 1,
+      "durationMs": 2526
+    },
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 2763,
+      "endMs": 12443,
+      "durationMs": 9680,
+      "data": {
+        "cueIndex": 1,
+        "text": "Welcome to Chromatic Invaders — a planetary Space Invaders remix where you orbit a circular world while concentric invader shells close in from every angle.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 2
+    },
+    {
+      "kind": "screenshot",
+      "label": "title-screen",
+      "startMs": 12912,
+      "endMs": 13315,
+      "data": {
+        "slug": "title-screen",
+        "narrative": "Title overlay with live orbital planet and top HUD.",
+        "imageRelPath": "screenshots/01-title-screen.png",
+        "index": 1
+      },
+      "id": 3,
+      "durationMs": 403
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 13315,
+      "endMs": 21955,
+      "durationMs": 8640,
+      "data": {
+        "cueIndex": 2,
+        "text": "Click Launch Defense to enter Wave 1, First Orbit. Five segmented orbital shield arcs guard your planet against descending fire.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 4
+    },
+    {
+      "kind": "click",
+      "label": "btn-primary",
+      "startMs": 14885,
+      "endMs": 15546,
+      "point": {
+        "x": 720,
+        "y": 647.8,
+        "normX": 0.5,
+        "normY": 0.6478
+      },
+      "box": {
+        "x": 636.5,
+        "y": 626.8,
+        "width": 167,
+        "height": 42,
+        "normX": 0.442,
+        "normY": 0.6268,
+        "normWidth": 0.116,
+        "normHeight": 0.042
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-primary",
+        "className": "btn-primary",
+        "text": "Launch Defense"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 13315
+      },
+      "id": 5,
+      "durationMs": 661
+    },
+    {
+      "kind": "screenshot",
+      "label": "wave-1-start",
+      "startMs": 22420,
+      "endMs": 22539,
+      "data": {
+        "slug": "wave-1-start",
+        "narrative": "Wave 1: First Orbit with five planetary bunker arcs.",
+        "imageRelPath": "screenshots/02-wave-1-start.png",
+        "index": 2
+      },
+      "id": 6,
+      "durationMs": 119
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 22539,
+      "endMs": 32059,
+      "durationMs": 9520,
+      "data": {
+        "cueIndex": 3,
+        "text": "As you sprint around the planet, your ship imparts tangential momentum to each bolt — creating sweeping orbital curveballs that bend across polar space.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 7
+    },
+    {
+      "kind": "screenshot",
+      "label": "orbital-curveballs",
+      "startMs": 32521,
+      "endMs": 32652,
+      "data": {
+        "slug": "orbital-curveballs",
+        "narrative": "High-speed orbital strafing curving laser bolts tangentially across the sky.",
+        "imageRelPath": "screenshots/03-orbital-curveballs.png",
+        "index": 3
+      },
+      "id": 8,
+      "durationMs": 131
+    },
+    {
+      "kind": "narration",
+      "label": "cue-4",
+      "startMs": 32652,
+      "endMs": 40652,
+      "durationMs": 8000,
+      "data": {
+        "cueIndex": 4,
+        "text": "Hold Shift to engage the Anchor Brake, snapping your angular velocity to zero and tightening your aim cone for pinpoint outer-ring snipes.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 9
+    },
+    {
+      "kind": "screenshot",
+      "label": "anchor-snipe",
+      "startMs": 41114,
+      "endMs": 41254,
+      "data": {
+        "slug": "anchor-snipe",
+        "narrative": "Anchor Brake tightening the dispersion cone for pinpoint shots.",
+        "imageRelPath": "screenshots/04-anchor-snipe.png",
+        "index": 4
+      },
+      "id": 10,
+      "durationMs": 140
+    },
+    {
+      "kind": "narration",
+      "label": "cue-5",
+      "startMs": 41254,
+      "endMs": 48534,
+      "durationMs": 7280,
+      "data": {
+        "cueIndex": 5,
+        "text": "Press P or click Pause at any time to inspect your wave status, switch modes, or resume right where you left off.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 11
+    },
+    {
+      "kind": "click",
+      "label": "btn-pause",
+      "startMs": 41963,
+      "endMs": 42380,
+      "point": {
+        "x": 1097.1,
+        "y": 24,
+        "normX": 0.7619,
+        "normY": 0.024
+      },
+      "box": {
+        "x": 1066.1,
+        "y": 8,
+        "width": 62.1,
+        "height": 32,
+        "normX": 0.7403,
+        "normY": 0.008,
+        "normWidth": 0.0431,
+        "normHeight": 0.032
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-pause",
+        "className": "btn-subtle",
+        "text": "Pause"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 41254
+      },
+      "id": 12,
+      "durationMs": 417
+    },
+    {
+      "kind": "screenshot",
+      "label": "paused-overlay",
+      "startMs": 48996,
+      "endMs": 49340,
+      "data": {
+        "slug": "paused-overlay",
+        "narrative": "Paused overlay with mode and camera view selectors.",
+        "imageRelPath": "screenshots/05-paused-overlay.png",
+        "index": 5
+      },
+      "id": 13,
+      "durationMs": 344
+    },
+    {
+      "kind": "click",
+      "label": "btn-primary",
+      "startMs": 50739,
+      "endMs": 51238,
+      "point": {
+        "x": 679.5,
+        "y": 636.8,
+        "normX": 0.4719,
+        "normY": 0.6368
+      },
+      "box": {
+        "x": 626.3,
+        "y": 615.8,
+        "width": 106.4,
+        "height": 42,
+        "normX": 0.4349,
+        "normY": 0.6158,
+        "normWidth": 0.0739,
+        "normHeight": 0.042
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-primary",
+        "className": "btn-primary",
+        "text": "Resume"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 49340
+      },
+      "id": 14,
+      "durationMs": 499
+    },
+    {
+      "kind": "narration",
+      "label": "cue-6",
+      "startMs": 51251,
+      "endMs": 58451,
+      "durationMs": 7200,
+      "data": {
+        "cueIndex": 6,
+        "text": "Mastering the rhythm between high-speed orbital strafing and anchored precision sets the foundation for the ten-stage campaign.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 15
+    },
+    {
+      "kind": "splash_outro",
+      "label": "Explore Chromatic Invaders",
+      "startMs": 58921,
+      "endMs": 62806,
+      "box": {
+        "x": 168.4,
+        "y": 245.9,
+        "width": 1103.2,
+        "height": 544.2,
+        "normX": 0.1169,
+        "normY": 0.2459,
+        "normWidth": 0.7661,
+        "normHeight": 0.5442
+      },
+      "data": {
+        "heading": "Explore Chromatic Invaders",
+        "repoUrl": "https://games.cognotik.com/games/chromatic-invaders/",
+        "installCmd": "python3 -m http.server 8766",
+        "theme": "newGame",
+        "qrBox": {
+          "x": 949,
+          "y": 375.8,
+          "width": 252.7,
+          "height": 279.4,
+          "normX": 0.659,
+          "normY": 0.3758,
+          "normWidth": 0.1755,
+          "normHeight": 0.2794
+        }
+      },
+      "id": 16,
+      "durationMs": 3885
+    }
+  ]
+}

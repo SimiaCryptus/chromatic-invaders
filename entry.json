@@ -1,0 +1,26 @@
+{
+  "id": "chromatic-invaders",
+  "title": "Chromatic Invaders",
+  "tags": [
+    "Arcade & Rhythm"
+  ],
+  "category": "game",
+  "href": "index.html",
+  "readme": "COGNOTIK.md",
+  "thumbnail": "logo.svg",
+  "screenshots": [
+    "demo/series/01-first-orbit/screenshots/03-orbital-curveballs.png",
+    "demo/series/02-gravity-deflectors/screenshots/01-wave-3-singularity.png",
+    "demo/series/02-gravity-deflectors/screenshots/03-wave-7-prism-polarity.png",
+    "demo/series/03-first-person-sky/screenshots/01-fpv-rotating-sky.png",
+    "demo/series/03-first-person-sky/screenshots/03-classic-arcade-mode.png",
+    "demo/series/04-chromatic-and-synth/screenshots/01-spectrum-amber-crt.png"
+  ],
+  "display": "catalog-display.js",
+  "order": 16,
+  "section": "games",
+  "icon": "CI",
+  "launchLabel": "Play Chromatic Invaders",
+  "pitch": "Orbit a glowing planet to fend off descending invader shells as live colors and music react to your play, bending shots around destroyable gravity pods and rotating the sky overhead in 1st-person view."
+}
+

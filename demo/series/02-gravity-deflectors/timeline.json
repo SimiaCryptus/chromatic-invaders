@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "slug": "02-gravity-deflectors",
+  "title": "Episode 2 — Gravitational Deflectors & Slingshots",
+  "projectName": "Chromatic Invaders",
+  "generatedAt": "2026-12-13T22:34:55.824Z",
+  "clockOriginEpochMs": 1797201229873,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 58600,
+    "rawVideoDurationMs": 58080
+  },
+  "segments": {
+    "introSplash": {
+      "startMs": 16,
+      "endMs": 2634,
+      "durationMs": 2618,
+      "label": "Gravitational Deflectors & Slingshots"
+    },
+    "gameplay": {
+      "startMs": 2634,
+      "endMs": 53230,
+      "durationMs": 50596,
+      "label": "gameplay"
+    },
+    "outroSplash": {
+      "startMs": 53230,
+      "endMs": 57136,
+      "durationMs": 3906,
+      "label": "Explore Chromatic Invaders"
+    },
+    "sections": [
+      {
+        "title": "Episode 2: Singularity Pods, Antigrav Lenses, and Prism Polarity wells",
+        "status": "passed",
+        "startMs": 0,
+        "endMs": 57137,
+        "durationMs": 57307
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "splash_intro",
+      "label": "Gravitational Deflectors & Slingshots",
+      "startMs": 16,
+      "endMs": 2634,
+      "box": {
+        "x": 163.5,
+        "y": 304.4,
+        "width": 1113,
+        "height": 406.2,
+        "normX": 0.1136,
+        "normY": 0.3044,
+        "normWidth": 0.7729,
+        "normHeight": 0.4062
+      },
+      "data": {
+        "badge": "Episode 2",
+        "title": "Gravitational Deflectors & Slingshots",
+        "subtitle": "Shatter pull/push gravity pods or curve shots around them for 2x Slingshot kills.",
+        "commands": [
+          "Singularity Pods (+)",
+          "Antigrav Lenses (-)",
+          "Prism Polarity Flip"
+        ],
+        "theme": "system"
+      },
+      "id": 1,
+      "durationMs": 2618
+    },
+    {
+      "kind": "click",
+      "label": "btn-primary",
+      "startMs": 4663,
+      "endMs": 5267,
+      "point": {
+        "x": 720,
+        "y": 647.8,
+        "normX": 0.5,
+        "normY": 0.6478
+      },
+      "box": {
+        "x": 636.5,
+        "y": 626.8,
+        "width": 167,
+        "height": 42,
+        "normX": 0.442,
+        "normY": 0.6268,
+        "normWidth": 0.116,
+        "normHeight": 0.042
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-primary",
+        "className": "btn-primary",
+        "text": "Launch Defense"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 2870
+      },
+      "id": 2,
+      "durationMs": 604
+    },
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 5304,
+      "endMs": 13944,
+      "durationMs": 8640,
+      "data": {
+        "cueIndex": 1,
+        "text": "From Wave 3 onward, Grav-Weaver invaders deploy destroyable gravitational deflectors right into mid-orbit to bend your shots off target.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 3
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 14399,
+      "endMs": 27279,
+      "durationMs": 12880,
+      "data": {
+        "cueIndex": 2,
+        "text": "Singularity Pods act as glowing gravity wells that pull passing bolts inward. Curve a shot around one into an invader for a double-point Gravity Slingshot bonus, or crack its core for a collapse shockwave.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 4
+    },
+    {
+      "kind": "screenshot",
+      "label": "wave-3-singularity",
+      "startMs": 27747,
+      "endMs": 27900,
+      "data": {
+        "slug": "wave-3-singularity",
+        "narrative": "Wave 3: Singularity Pods bending curved trajectories and laser trails.",
+        "imageRelPath": "screenshots/01-wave-3-singularity.png",
+        "index": 1
+      },
+      "id": 5,
+      "durationMs": 153
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 27900,
+      "endMs": 35420,
+      "durationMs": 7520,
+      "data": {
+        "cueIndex": 3,
+        "text": "Wave 4 introduces Antigrav Lenses — repulsive push fields that deflect straight shots away from Nova Core clusters.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 6
+    },
+    {
+      "kind": "screenshot",
+      "label": "wave-4-antigrav",
+      "startMs": 35891,
+      "endMs": 36009,
+      "data": {
+        "slug": "wave-4-antigrav",
+        "narrative": "Wave 4: Repulsor Canopy with Antigrav Lenses shielding Nova Core clusters.",
+        "imageRelPath": "screenshots/02-wave-4-antigrav.png",
+        "index": 2
+      },
+      "id": 7,
+      "durationMs": 118
+    },
+    {
+      "kind": "narration",
+      "label": "cue-4",
+      "startMs": 36009,
+      "endMs": 45369,
+      "durationMs": 9360,
+      "data": {
+        "cueIndex": 4,
+        "text": "In Wave 7, Prism Polarity, shattering a Prism Carrier flips every reactive Prism Well from pull to push while shifting the live color palette.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 8
+    },
+    {
+      "kind": "screenshot",
+      "label": "wave-7-prism-polarity",
+      "startMs": 45842,
+      "endMs": 46034,
+      "data": {
+        "slug": "wave-7-prism-polarity",
+        "narrative": "Wave 7: Prism Polarity with reactive gravity wells that flip on Prism breaks.",
+        "imageRelPath": "screenshots/03-wave-7-prism-polarity.png",
+        "index": 3
+      },
+      "id": 9,
+      "durationMs": 192
+    },
+    {
+      "kind": "narration",
+      "label": "cue-5",
+      "startMs": 46035,
+      "endMs": 52755,
+      "durationMs": 6720,
+      "data": {
+        "cueIndex": 5,
+        "text": "Every gravitational deflector is both a hazard and a tactical weapon waiting to be exploited or shattered.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 10
+    },
+    {
+      "kind": "splash_outro",
+      "label": "Explore Chromatic Invaders",
+      "startMs": 53230,
+      "endMs": 57136,
+      "box": {
+        "x": 168.4,
+        "y": 245.9,
+        "width": 1103.2,
+        "height": 544.2,
+        "normX": 0.1169,
+        "normY": 0.2459,
+        "normWidth": 0.7661,
+        "normHeight": 0.5442
+      },
+      "data": {
+        "heading": "Explore Chromatic Invaders",
+        "repoUrl": "https://games.cognotik.com/games/chromatic-invaders/",
+        "installCmd": "python3 -m http.server 8766",
+        "theme": "newGame",
+        "qrBox": {
+          "x": 948.5,
+          "y": 378.6,
+          "width": 252.2,
+          "height": 278.8,
+          "normX": 0.6587,
+          "normY": 0.3786,
+          "normWidth": 0.1751,
+          "normHeight": 0.2788
+        }
+      },
+      "id": 11,
+      "durationMs": 3906
+    }
+  ]
+}

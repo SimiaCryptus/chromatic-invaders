@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "slug": "01-first-orbit",
+  "title": "Episode 1 — First Orbit & Orbital Curveballs",
+  "projectName": "Chromatic Invaders",
+  "generatedAt": "2026-12-13T22:38:53.188Z",
+  "stats": {
+    "sectionsTotal": 1,
+    "sectionsPassed": 1,
+    "sectionsFailed": 0,
+    "screenshots": 5
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "ttsProvider": "elevenlabs",
+    "ttsVoice": "eVbXsk380msCd98VvvmQ",
+    "ttsModel": "eleven_v4",
+    "durationSec": 64.2,
+    "cueCount": 6
+  },
+  "timelineRelPath": "timeline.json",
+  "sections": [
+    {
+      "title": "Episode 1: Title screen, orbital curveballs, anchor brake sniping, and pause flow",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Title overlay with live orbital planet and top HUD.",
+          "imageRelPath": "screenshots/01-title-screen.png",
+          "alt": "Title overlay with live orbital planet and top HUD."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Wave 1: First Orbit with five planetary bunker arcs.",
+          "imageRelPath": "screenshots/02-wave-1-start.png",
+          "alt": "Wave 1: First Orbit with five planetary bunker arcs."
+        },
+        {
+          "kind": "screenshot",
+          "text": "High-speed orbital strafing curving laser bolts tangentially across the sky.",
+          "imageRelPath": "screenshots/03-orbital-curveballs.png",
+          "alt": "High-speed orbital strafing curving laser bolts tangentially across the sky."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Anchor Brake tightening the dispersion cone for pinpoint shots.",
+          "imageRelPath": "screenshots/04-anchor-snipe.png",
+          "alt": "Anchor Brake tightening the dispersion cone for pinpoint shots."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Paused overlay with mode and camera view selectors.",
+          "imageRelPath": "screenshots/05-paused-overlay.png",
+          "alt": "Paused overlay with mode and camera view selectors."
+        }
+      ],
+      "durationMs": 62849
+    }
+  ]
+}
