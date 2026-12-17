@@ -3,8 +3,8 @@
   "slug": "03-first-person-sky",
   "title": "Episode 3 — 1st-Person Rotating-Sky View & Classic Mode",
   "projectName": "Chromatic Invaders",
-  "generatedAt": "2026-12-13T22:36:08.953Z",
-  "clockOriginEpochMs": 1797201307875,
+  "generatedAt": "2026-12-17T04:00:04.895Z",
+  "clockOriginEpochMs": 1797479945632,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 56560,
-    "rawVideoDurationMs": 56040
+    "durationMs": 55360,
+    "rawVideoDurationMs": 54840
   },
   "segments": {
     "introSplash": {
-      "startMs": 6,
-      "endMs": 2589,
-      "durationMs": 2583,
+      "startMs": 4,
+      "endMs": 2499,
+      "durationMs": 2495,
       "label": "1st-Person Rotating-Sky View"
     },
     "gameplay": {
-      "startMs": 2589,
-      "endMs": 51163,
-      "durationMs": 48574,
+      "startMs": 2499,
+      "endMs": 49940,
+      "durationMs": 47441,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 51163,
-      "endMs": 55056,
-      "durationMs": 3893,
+      "startMs": 49940,
+      "endMs": 53816,
+      "durationMs": 3876,
       "label": "Explore Chromatic Invaders"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 3: Seamless Orbital to 1st-Person Rotating Sky and Classic Arcade mode",
         "status": "passed",
         "startMs": 0,
-        "endMs": 55057,
-        "durationMs": 55196
+        "endMs": 53817,
+        "durationMs": 53883
       }
     ]
   },
@@ -49,17 +49,17 @@
     {
       "kind": "splash_intro",
       "label": "1st-Person Rotating-Sky View",
-      "startMs": 6,
-      "endMs": 2589,
+      "startMs": 4,
+      "endMs": 2499,
       "box": {
-        "x": 163.5,
-        "y": 304.4,
-        "width": 1113,
-        "height": 406.2,
-        "normX": 0.1136,
-        "normY": 0.3044,
-        "normWidth": 0.7729,
-        "normHeight": 0.4062
+        "x": 166.1,
+        "y": 311,
+        "width": 1107.7,
+        "height": 404.3,
+        "normX": 0.1154,
+        "normY": 0.311,
+        "normWidth": 0.7693,
+        "normHeight": 0.4043
       },
       "data": {
         "badge": "Episode 3",
@@ -74,13 +74,13 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2583
+      "durationMs": 2495
     },
     {
       "kind": "click",
       "label": "btn-primary",
-      "startMs": 4519,
-      "endMs": 5049,
+      "startMs": 3984,
+      "endMs": 4517,
       "point": {
         "x": 720,
         "y": 647.8,
@@ -105,16 +105,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 2786
+        "glideStartMs": 2598
       },
       "id": 2,
-      "durationMs": 530
+      "durationMs": 533
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 5064,
-      "endMs": 12344,
+      "startMs": 4528,
+      "endMs": 11808,
       "durationMs": 7280,
       "data": {
         "cueIndex": 1,
@@ -127,8 +127,8 @@
     {
       "kind": "click",
       "label": "btn-view",
-      "startMs": 5930,
-      "endMs": 6509,
+      "startMs": 5243,
+      "endMs": 5722,
       "point": {
         "x": 1004.8,
         "y": 24,
@@ -153,16 +153,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 5064
+        "glideStartMs": 4528
       },
       "id": 4,
-      "durationMs": 579
+      "durationMs": 479
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 12812,
-      "endMs": 22812,
+      "startMs": 12262,
+      "endMs": 22262,
       "durationMs": 10000,
       "data": {
         "cueIndex": 2,
@@ -175,8 +175,8 @@
     {
       "kind": "screenshot",
       "label": "fpv-rotating-sky",
-      "startMs": 23274,
-      "endMs": 23826,
+      "startMs": 22730,
+      "endMs": 22860,
       "data": {
         "slug": "fpv-rotating-sky",
         "narrative": "1st-Person View: rotating meridian sky dome, horizon banking, and descending invaders.",
@@ -184,13 +184,13 @@
         "index": 1
       },
       "id": 6,
-      "durationMs": 552
+      "durationMs": 130
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 23826,
-      "endMs": 32306,
+      "startMs": 22861,
+      "endMs": 31341,
       "durationMs": 8480,
       "data": {
         "cueIndex": 3,
@@ -203,8 +203,8 @@
     {
       "kind": "screenshot",
       "label": "fpv-radar-action",
-      "startMs": 32767,
-      "endMs": 33073,
+      "startMs": 31801,
+      "endMs": 31929,
       "data": {
         "slug": "fpv-radar-action",
         "narrative": "1st-Person View with 360-degree polar mini-radar and glowing gravity pod overhead.",
@@ -212,13 +212,13 @@
         "index": 2
       },
       "id": 8,
-      "durationMs": 306
+      "durationMs": 128
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 33073,
-      "endMs": 41953,
+      "startMs": 31929,
+      "endMs": 40809,
       "durationMs": 8880,
       "data": {
         "cueIndex": 4,
@@ -231,8 +231,8 @@
     {
       "kind": "screenshot",
       "label": "classic-arcade-mode",
-      "startMs": 42419,
-      "endMs": 42622,
+      "startMs": 41273,
+      "endMs": 41391,
       "data": {
         "slug": "classic-arcade-mode",
         "narrative": "Classic Arcade mode with flat horizontal invader march and Chromatic styling.",
@@ -240,13 +240,13 @@
         "index": 3
       },
       "id": 10,
-      "durationMs": 203
+      "durationMs": 118
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 42622,
-      "endMs": 50702,
+      "startMs": 41392,
+      "endMs": 49472,
       "durationMs": 8080,
       "data": {
         "cueIndex": 5,
@@ -259,8 +259,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Chromatic Invaders",
-      "startMs": 51163,
-      "endMs": 55056,
+      "startMs": 49940,
+      "endMs": 53816,
       "box": {
         "x": 168.4,
         "y": 245.9,
@@ -277,18 +277,18 @@
         "installCmd": "python3 -m http.server 8766",
         "theme": "newGame",
         "qrBox": {
-          "x": 949.5,
-          "y": 373.2,
-          "width": 253.2,
-          "height": 279.9,
-          "normX": 0.6593,
-          "normY": 0.3732,
-          "normWidth": 0.1758,
-          "normHeight": 0.2799
+          "x": 948.5,
+          "y": 378.6,
+          "width": 252.2,
+          "height": 278.8,
+          "normX": 0.6587,
+          "normY": 0.3786,
+          "normWidth": 0.1751,
+          "normHeight": 0.2788
         }
       },
       "id": 12,
-      "durationMs": 3893
+      "durationMs": 3876
     }
   ]
 }

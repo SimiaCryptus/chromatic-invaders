@@ -1,24 +1,24 @@
 1
-00:00:02,763 --> 00:00:12,443
+00:00:02,736 --> 00:00:12,416
 Welcome to Chromatic Invaders — a planetary Space Invaders remix where you orbit a circular world while concentric invader shells close in from every angle.
 
 2
-00:00:13,315 --> 00:00:21,955
+00:00:13,258 --> 00:00:21,898
 Click Launch Defense to enter Wave 1, First Orbit. Five segmented orbital shield arcs guard your planet against descending fire.
 
 3
-00:00:22,539 --> 00:00:32,059
+00:00:22,507 --> 00:00:32,027
 As you sprint around the planet, your ship imparts tangential momentum to each bolt — creating sweeping orbital curveballs that bend across polar space.
 
 4
-00:00:32,652 --> 00:00:40,652
+00:00:32,619 --> 00:00:40,619
 Hold Shift to engage the Anchor Brake, snapping your angular velocity to zero and tightening your aim cone for pinpoint outer-ring snipes.
 
 5
-00:00:41,254 --> 00:00:48,534
+00:00:41,208 --> 00:00:48,488
 Press P or click Pause at any time to inspect your wave status, switch modes, or resume right where you left off.
 
 6
-00:00:51,251 --> 00:00:58,451
+00:00:51,213 --> 00:00:58,413
 Mastering the rhythm between high-speed orbital strafing and anchored precision sets the foundation for the ten-stage campaign.
 
