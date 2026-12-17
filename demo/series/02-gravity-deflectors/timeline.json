@@ -3,8 +3,8 @@
   "slug": "02-gravity-deflectors",
   "title": "Episode 2 — Gravitational Deflectors & Slingshots",
   "projectName": "Chromatic Invaders",
-  "generatedAt": "2026-12-17T03:59:05.540Z",
-  "clockOriginEpochMs": 1797479883568,
+  "generatedAt": "2026-12-17T13:37:36.186Z",
+  "clockOriginEpochMs": 1797514594357,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 57880,
-    "rawVideoDurationMs": 57360
+    "durationMs": 57840,
+    "rawVideoDurationMs": 57320
   },
   "segments": {
     "introSplash": {
-      "startMs": 4,
-      "endMs": 2502,
-      "durationMs": 2498,
+      "startMs": 2,
+      "endMs": 2509,
+      "durationMs": 2507,
       "label": "Gravitational Deflectors & Slingshots"
     },
     "gameplay": {
-      "startMs": 2502,
-      "endMs": 52473,
-      "durationMs": 49971,
+      "startMs": 2509,
+      "endMs": 52414,
+      "durationMs": 49905,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 52473,
-      "endMs": 56363,
-      "durationMs": 3890,
+      "startMs": 52414,
+      "endMs": 56302,
+      "durationMs": 3888,
       "label": "Explore Chromatic Invaders"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 2: Singularity Pods, Antigrav Lenses, and Prism Polarity wells",
         "status": "passed",
         "startMs": 0,
-        "endMs": 56364,
-        "durationMs": 56429
+        "endMs": 56304,
+        "durationMs": 56366
       }
     ]
   },
@@ -49,12 +49,12 @@
     {
       "kind": "splash_intro",
       "label": "Gravitational Deflectors & Slingshots",
-      "startMs": 4,
-      "endMs": 2502,
+      "startMs": 2,
+      "endMs": 2509,
       "box": {
         "x": 166.1,
         "y": 311,
-        "width": 1107.7,
+        "width": 1107.8,
         "height": 404.3,
         "normX": 0.1154,
         "normY": 0.311,
@@ -73,26 +73,26 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2498
+      "durationMs": 2507
     },
     {
       "kind": "click",
       "label": "btn-primary",
-      "startMs": 4046,
-      "endMs": 4572,
+      "startMs": 4023,
+      "endMs": 4523,
       "point": {
         "x": 720,
-        "y": 647.8,
+        "y": 666.3,
         "normX": 0.5,
-        "normY": 0.6478
+        "normY": 0.6663
       },
       "box": {
         "x": 636.5,
-        "y": 626.8,
+        "y": 645.3,
         "width": 167,
         "height": 42,
         "normX": 0.442,
-        "normY": 0.6268,
+        "normY": 0.6453,
         "normWidth": 0.116,
         "normHeight": 0.042
       },
@@ -104,16 +104,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 2606
+        "glideStartMs": 2633
       },
       "id": 2,
-      "durationMs": 526
+      "durationMs": 500
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 4595,
-      "endMs": 13235,
+      "startMs": 4546,
+      "endMs": 13186,
       "durationMs": 8640,
       "data": {
         "cueIndex": 1,
@@ -126,8 +126,8 @@
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 13692,
-      "endMs": 26572,
+      "startMs": 13647,
+      "endMs": 26527,
       "durationMs": 12880,
       "data": {
         "cueIndex": 2,
@@ -140,8 +140,8 @@
     {
       "kind": "screenshot",
       "label": "wave-3-singularity",
-      "startMs": 27042,
-      "endMs": 27192,
+      "startMs": 26991,
+      "endMs": 27142,
       "data": {
         "slug": "wave-3-singularity",
         "narrative": "Wave 3: Singularity Pods bending curved trajectories and laser trails.",
@@ -149,13 +149,13 @@
         "index": 1
       },
       "id": 5,
-      "durationMs": 150
+      "durationMs": 151
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 27192,
-      "endMs": 34712,
+      "startMs": 27142,
+      "endMs": 34662,
       "durationMs": 7520,
       "data": {
         "cueIndex": 3,
@@ -168,8 +168,8 @@
     {
       "kind": "screenshot",
       "label": "wave-4-antigrav",
-      "startMs": 35178,
-      "endMs": 35311,
+      "startMs": 35126,
+      "endMs": 35266,
       "data": {
         "slug": "wave-4-antigrav",
         "narrative": "Wave 4: Repulsor Canopy with Antigrav Lenses shielding Nova Core clusters.",
@@ -177,13 +177,13 @@
         "index": 2
       },
       "id": 7,
-      "durationMs": 133
+      "durationMs": 140
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 35311,
-      "endMs": 44671,
+      "startMs": 35266,
+      "endMs": 44626,
       "durationMs": 9360,
       "data": {
         "cueIndex": 4,
@@ -196,8 +196,8 @@
     {
       "kind": "screenshot",
       "label": "wave-7-prism-polarity",
-      "startMs": 45143,
-      "endMs": 45286,
+      "startMs": 45100,
+      "endMs": 45225,
       "data": {
         "slug": "wave-7-prism-polarity",
         "narrative": "Wave 7: Prism Polarity with reactive gravity wells that flip on Prism breaks.",
@@ -205,13 +205,13 @@
         "index": 3
       },
       "id": 9,
-      "durationMs": 143
+      "durationMs": 125
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 45287,
-      "endMs": 52007,
+      "startMs": 45225,
+      "endMs": 51945,
       "durationMs": 6720,
       "data": {
         "cueIndex": 5,
@@ -224,8 +224,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Chromatic Invaders",
-      "startMs": 52473,
-      "endMs": 56363,
+      "startMs": 52414,
+      "endMs": 56302,
       "box": {
         "x": 168.4,
         "y": 245.9,
@@ -242,18 +242,18 @@
         "installCmd": "python3 -m http.server 8766",
         "theme": "newGame",
         "qrBox": {
-          "x": 949,
-          "y": 375.8,
-          "width": 252.7,
-          "height": 279.4,
-          "normX": 0.659,
-          "normY": 0.3758,
-          "normWidth": 0.1755,
-          "normHeight": 0.2794
+          "x": 948.5,
+          "y": 378.6,
+          "width": 252.2,
+          "height": 278.8,
+          "normX": 0.6587,
+          "normY": 0.3786,
+          "normWidth": 0.1751,
+          "normHeight": 0.2788
         }
       },
       "id": 11,
-      "durationMs": 3890
+      "durationMs": 3888
     }
   ]
 }

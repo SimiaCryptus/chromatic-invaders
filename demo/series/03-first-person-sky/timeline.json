@@ -3,8 +3,8 @@
   "slug": "03-first-person-sky",
   "title": "Episode 3 — 1st-Person Rotating-Sky View & Classic Mode",
   "projectName": "Chromatic Invaders",
-  "generatedAt": "2026-12-17T04:00:04.895Z",
-  "clockOriginEpochMs": 1797479945632,
+  "generatedAt": "2026-12-17T13:38:35.685Z",
+  "clockOriginEpochMs": 1797514656269,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 55360,
-    "rawVideoDurationMs": 54840
+    "durationMs": 55560,
+    "rawVideoDurationMs": 55040
   },
   "segments": {
     "introSplash": {
-      "startMs": 4,
-      "endMs": 2499,
-      "durationMs": 2495,
+      "startMs": 2,
+      "endMs": 2509,
+      "durationMs": 2507,
       "label": "1st-Person Rotating-Sky View"
     },
     "gameplay": {
-      "startMs": 2499,
-      "endMs": 49940,
-      "durationMs": 47441,
+      "startMs": 2509,
+      "endMs": 50205,
+      "durationMs": 47696,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 49940,
-      "endMs": 53816,
-      "durationMs": 3876,
+      "startMs": 50205,
+      "endMs": 54082,
+      "durationMs": 3877,
       "label": "Explore Chromatic Invaders"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 3: Seamless Orbital to 1st-Person Rotating Sky and Classic Arcade mode",
         "status": "passed",
         "startMs": 0,
-        "endMs": 53817,
-        "durationMs": 53883
+        "endMs": 54085,
+        "durationMs": 54147
       }
     ]
   },
@@ -49,12 +49,12 @@
     {
       "kind": "splash_intro",
       "label": "1st-Person Rotating-Sky View",
-      "startMs": 4,
-      "endMs": 2499,
+      "startMs": 2,
+      "endMs": 2509,
       "box": {
         "x": 166.1,
         "y": 311,
-        "width": 1107.7,
+        "width": 1107.8,
         "height": 404.3,
         "normX": 0.1154,
         "normY": 0.311,
@@ -74,26 +74,26 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2495
+      "durationMs": 2507
     },
     {
       "kind": "click",
       "label": "btn-primary",
-      "startMs": 3984,
-      "endMs": 4517,
+      "startMs": 4125,
+      "endMs": 4693,
       "point": {
         "x": 720,
-        "y": 647.8,
+        "y": 666.3,
         "normX": 0.5,
-        "normY": 0.6478
+        "normY": 0.6663
       },
       "box": {
         "x": 636.5,
-        "y": 626.8,
+        "y": 645.3,
         "width": 167,
         "height": 42,
         "normX": 0.442,
-        "normY": 0.6268,
+        "normY": 0.6453,
         "normWidth": 0.116,
         "normHeight": 0.042
       },
@@ -105,16 +105,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 2598
+        "glideStartMs": 2630
       },
       "id": 2,
-      "durationMs": 533
+      "durationMs": 568
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 4528,
-      "endMs": 11808,
+      "startMs": 4721,
+      "endMs": 12001,
       "durationMs": 7280,
       "data": {
         "cueIndex": 1,
@@ -127,21 +127,21 @@
     {
       "kind": "click",
       "label": "btn-view",
-      "startMs": 5243,
-      "endMs": 5722,
+      "startMs": 5460,
+      "endMs": 5950,
       "point": {
         "x": 1004.8,
-        "y": 24,
+        "y": 61,
         "normX": 0.6977,
-        "normY": 0.024
+        "normY": 0.061
       },
       "box": {
         "x": 951.4,
-        "y": 8,
+        "y": 45,
         "width": 106.7,
         "height": 32,
         "normX": 0.6607,
-        "normY": 0.008,
+        "normY": 0.045,
         "normWidth": 0.0741,
         "normHeight": 0.032
       },
@@ -153,16 +153,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 4528
+        "glideStartMs": 4721
       },
       "id": 4,
-      "durationMs": 479
+      "durationMs": 490
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 12262,
-      "endMs": 22262,
+      "startMs": 12467,
+      "endMs": 22467,
       "durationMs": 10000,
       "data": {
         "cueIndex": 2,
@@ -175,8 +175,8 @@
     {
       "kind": "screenshot",
       "label": "fpv-rotating-sky",
-      "startMs": 22730,
-      "endMs": 22860,
+      "startMs": 22940,
+      "endMs": 23097,
       "data": {
         "slug": "fpv-rotating-sky",
         "narrative": "1st-Person View: rotating meridian sky dome, horizon banking, and descending invaders.",
@@ -184,13 +184,13 @@
         "index": 1
       },
       "id": 6,
-      "durationMs": 130
+      "durationMs": 157
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 22861,
-      "endMs": 31341,
+      "startMs": 23097,
+      "endMs": 31577,
       "durationMs": 8480,
       "data": {
         "cueIndex": 3,
@@ -203,8 +203,8 @@
     {
       "kind": "screenshot",
       "label": "fpv-radar-action",
-      "startMs": 31801,
-      "endMs": 31929,
+      "startMs": 32044,
+      "endMs": 32191,
       "data": {
         "slug": "fpv-radar-action",
         "narrative": "1st-Person View with 360-degree polar mini-radar and glowing gravity pod overhead.",
@@ -212,13 +212,13 @@
         "index": 2
       },
       "id": 8,
-      "durationMs": 128
+      "durationMs": 147
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 31929,
-      "endMs": 40809,
+      "startMs": 32191,
+      "endMs": 41071,
       "durationMs": 8880,
       "data": {
         "cueIndex": 4,
@@ -231,8 +231,8 @@
     {
       "kind": "screenshot",
       "label": "classic-arcade-mode",
-      "startMs": 41273,
-      "endMs": 41391,
+      "startMs": 41540,
+      "endMs": 41655,
       "data": {
         "slug": "classic-arcade-mode",
         "narrative": "Classic Arcade mode with flat horizontal invader march and Chromatic styling.",
@@ -240,13 +240,13 @@
         "index": 3
       },
       "id": 10,
-      "durationMs": 118
+      "durationMs": 115
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 41392,
-      "endMs": 49472,
+      "startMs": 41655,
+      "endMs": 49735,
       "durationMs": 8080,
       "data": {
         "cueIndex": 5,
@@ -259,8 +259,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Chromatic Invaders",
-      "startMs": 49940,
-      "endMs": 53816,
+      "startMs": 50205,
+      "endMs": 54082,
       "box": {
         "x": 168.4,
         "y": 245.9,
@@ -288,7 +288,7 @@
         }
       },
       "id": 12,
-      "durationMs": 3876
+      "durationMs": 3877
     }
   ]
 }

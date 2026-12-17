@@ -3,7 +3,7 @@
   "slug": "02-gravity-deflectors",
   "title": "Episode 2 — Gravitational Deflectors & Slingshots",
   "projectName": "Chromatic Invaders",
-  "generatedAt": "2026-12-17T03:59:05.547Z",
+  "generatedAt": "2026-12-17T13:37:36.188Z",
   "stats": {
     "sectionsTotal": 1,
     "sectionsPassed": 1,
@@ -17,7 +17,7 @@
     "ttsProvider": "elevenlabs",
     "ttsVoice": "eVbXsk380msCd98VvvmQ",
     "ttsModel": "eleven_v4",
-    "durationSec": 57.88,
+    "durationSec": 57.84,
     "cueCount": 5
   },
   "timelineRelPath": "timeline.json",
@@ -45,7 +45,7 @@
           "alt": "Wave 7: Prism Polarity with reactive gravity wells that flip on Prism breaks."
         }
       ],
-      "durationMs": 56429
+      "durationMs": 56366
     }
   ]
 }

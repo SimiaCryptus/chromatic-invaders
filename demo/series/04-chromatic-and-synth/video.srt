@@ -1,20 +1,20 @@
 1
-00:00:05,594 --> 00:00:14,314
+00:00:05,466 --> 00:00:14,186
 Like every title in the Chromatic family, Chromatic Invaders pairs eleven OKLab ThemeCAD palettes with a live procedural Tartlet synthesizer.
 
 2
-00:00:14,770 --> 00:00:24,690
+00:00:14,644 --> 00:00:24,564
 Open Spectrum in the top bar to jump between palettes such as Amber CRT, Rosewood, or Hardcore Mode, or lock a favorite theme to disable live drift.
 
 3
-00:00:26,256 --> 00:00:35,616
+00:00:26,213 --> 00:00:35,573
 Click Synth to open the live Tartlet player and watch the accelerating four-note heartbeat bassline, sky pad, and gravity hum respond in real time.
 
 4
-00:00:37,178 --> 00:00:45,578
+00:00:37,166 --> 00:00:45,566
 Press question mark anytime for the quick-reference controls modal, and share your exact mode, view, and starting wave right from the page URL.
 
 5
-00:00:47,186 --> 00:00:54,226
+00:00:47,181 --> 00:00:54,221
 Open Chromatic Invaders in any browser — no installs, no accounts, just orbit, curve, and defend.
 

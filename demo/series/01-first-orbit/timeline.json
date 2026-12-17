@@ -3,8 +3,8 @@
   "slug": "01-first-orbit",
   "title": "Episode 1 — First Orbit & Orbital Curveballs",
   "projectName": "Chromatic Invaders",
-  "generatedAt": "2026-12-17T03:58:03.483Z",
-  "clockOriginEpochMs": 1797479814977,
+  "generatedAt": "2026-12-17T13:36:34.274Z",
+  "clockOriginEpochMs": 1797514525893,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 64360,
-    "rawVideoDurationMs": 63840
+    "durationMs": 64200,
+    "rawVideoDurationMs": 63680
   },
   "segments": {
     "introSplash": {
-      "startMs": 8,
-      "endMs": 2546,
-      "durationMs": 2538,
+      "startMs": 9,
+      "endMs": 2548,
+      "durationMs": 2539,
       "label": "First Orbit & Orbital Curveballs"
     },
     "gameplay": {
-      "startMs": 2546,
-      "endMs": 58888,
-      "durationMs": 56342,
+      "startMs": 2548,
+      "endMs": 58818,
+      "durationMs": 56270,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 58888,
-      "endMs": 62776,
-      "durationMs": 3888,
+      "startMs": 58818,
+      "endMs": 62714,
+      "durationMs": 3896,
       "label": "Explore Chromatic Invaders"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 1: Title screen, orbital curveballs, anchor brake sniping, and pause flow",
         "status": "passed",
         "startMs": 0,
-        "endMs": 62777,
-        "durationMs": 62885
+        "endMs": 62716,
+        "durationMs": 62826
       }
     ]
   },
@@ -49,8 +49,8 @@
     {
       "kind": "splash_intro",
       "label": "First Orbit & Orbital Curveballs",
-      "startMs": 8,
-      "endMs": 2546,
+      "startMs": 9,
+      "endMs": 2548,
       "box": {
         "x": 165.1,
         "y": 308.5,
@@ -74,13 +74,13 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2538
+      "durationMs": 2539
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 2736,
-      "endMs": 12416,
+      "startMs": 2806,
+      "endMs": 12486,
       "durationMs": 9680,
       "data": {
         "cueIndex": 1,
@@ -93,8 +93,8 @@
     {
       "kind": "screenshot",
       "label": "title-screen",
-      "startMs": 12895,
-      "endMs": 13258,
+      "startMs": 12969,
+      "endMs": 13314,
       "data": {
         "slug": "title-screen",
         "narrative": "Title overlay with live orbital planet and top HUD.",
@@ -102,13 +102,13 @@
         "index": 1
       },
       "id": 3,
-      "durationMs": 363
+      "durationMs": 345
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 13258,
-      "endMs": 21898,
+      "startMs": 13314,
+      "endMs": 21954,
       "durationMs": 8640,
       "data": {
         "cueIndex": 2,
@@ -121,21 +121,21 @@
     {
       "kind": "click",
       "label": "btn-primary",
-      "startMs": 14671,
-      "endMs": 15282,
+      "startMs": 14795,
+      "endMs": 15412,
       "point": {
         "x": 720,
-        "y": 647.8,
+        "y": 666.3,
         "normX": 0.5,
-        "normY": 0.6478
+        "normY": 0.6663
       },
       "box": {
         "x": 636.5,
-        "y": 626.8,
+        "y": 645.3,
         "width": 167,
         "height": 42,
         "normX": 0.442,
-        "normY": 0.6268,
+        "normY": 0.6453,
         "normWidth": 0.116,
         "normHeight": 0.042
       },
@@ -147,16 +147,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 13258
+        "glideStartMs": 13315
       },
       "id": 5,
-      "durationMs": 611
+      "durationMs": 617
     },
     {
       "kind": "screenshot",
       "label": "wave-1-start",
-      "startMs": 22366,
-      "endMs": 22507,
+      "startMs": 22432,
+      "endMs": 22570,
       "data": {
         "slug": "wave-1-start",
         "narrative": "Wave 1: First Orbit with five planetary bunker arcs.",
@@ -164,13 +164,13 @@
         "index": 2
       },
       "id": 6,
-      "durationMs": 141
+      "durationMs": 138
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 22507,
-      "endMs": 32027,
+      "startMs": 22571,
+      "endMs": 32091,
       "durationMs": 9520,
       "data": {
         "cueIndex": 3,
@@ -183,8 +183,8 @@
     {
       "kind": "screenshot",
       "label": "orbital-curveballs",
-      "startMs": 32494,
-      "endMs": 32619,
+      "startMs": 32559,
+      "endMs": 32702,
       "data": {
         "slug": "orbital-curveballs",
         "narrative": "High-speed orbital strafing curving laser bolts tangentially across the sky.",
@@ -192,13 +192,13 @@
         "index": 3
       },
       "id": 8,
-      "durationMs": 125
+      "durationMs": 143
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 32619,
-      "endMs": 40619,
+      "startMs": 32702,
+      "endMs": 40702,
       "durationMs": 8000,
       "data": {
         "cueIndex": 4,
@@ -211,8 +211,8 @@
     {
       "kind": "screenshot",
       "label": "anchor-snipe",
-      "startMs": 41083,
-      "endMs": 41208,
+      "startMs": 41174,
+      "endMs": 41319,
       "data": {
         "slug": "anchor-snipe",
         "narrative": "Anchor Brake tightening the dispersion cone for pinpoint shots.",
@@ -220,13 +220,13 @@
         "index": 4
       },
       "id": 10,
-      "durationMs": 125
+      "durationMs": 145
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 41208,
-      "endMs": 48488,
+      "startMs": 41320,
+      "endMs": 48600,
       "durationMs": 7280,
       "data": {
         "cueIndex": 5,
@@ -239,21 +239,21 @@
     {
       "kind": "click",
       "label": "btn-pause",
-      "startMs": 41915,
-      "endMs": 42324,
+      "startMs": 42066,
+      "endMs": 42506,
       "point": {
         "x": 1097.1,
-        "y": 24,
+        "y": 61,
         "normX": 0.7619,
-        "normY": 0.024
+        "normY": 0.061
       },
       "box": {
         "x": 1066.1,
-        "y": 8,
+        "y": 45,
         "width": 62.1,
         "height": 32,
         "normX": 0.7403,
-        "normY": 0.008,
+        "normY": 0.045,
         "normWidth": 0.0431,
         "normHeight": 0.032
       },
@@ -265,16 +265,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 41208
+        "glideStartMs": 41320
       },
       "id": 12,
-      "durationMs": 409
+      "durationMs": 440
     },
     {
       "kind": "screenshot",
       "label": "paused-overlay",
-      "startMs": 48949,
-      "endMs": 49316,
+      "startMs": 49070,
+      "endMs": 49374,
       "data": {
         "slug": "paused-overlay",
         "narrative": "Paused overlay with mode and camera view selectors.",
@@ -282,26 +282,26 @@
         "index": 5
       },
       "id": 13,
-      "durationMs": 367
+      "durationMs": 304
     },
     {
       "kind": "click",
       "label": "btn-primary",
-      "startMs": 50666,
-      "endMs": 51206,
+      "startMs": 50681,
+      "endMs": 51134,
       "point": {
         "x": 679.5,
-        "y": 636.8,
+        "y": 655.3,
         "normX": 0.4719,
-        "normY": 0.6368
+        "normY": 0.6553
       },
       "box": {
         "x": 626.3,
-        "y": 615.8,
+        "y": 634.3,
         "width": 106.4,
         "height": 42,
         "normX": 0.4349,
-        "normY": 0.6158,
+        "normY": 0.6343,
         "normWidth": 0.0739,
         "normHeight": 0.042
       },
@@ -313,16 +313,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 49316
+        "glideStartMs": 49374
       },
       "id": 14,
-      "durationMs": 540
+      "durationMs": 453
     },
     {
       "kind": "narration",
       "label": "cue-6",
-      "startMs": 51213,
-      "endMs": 58413,
+      "startMs": 51142,
+      "endMs": 58342,
       "durationMs": 7200,
       "data": {
         "cueIndex": 6,
@@ -335,8 +335,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Chromatic Invaders",
-      "startMs": 58888,
-      "endMs": 62776,
+      "startMs": 58818,
+      "endMs": 62714,
       "box": {
         "x": 168.4,
         "y": 245.9,
@@ -353,18 +353,18 @@
         "installCmd": "python3 -m http.server 8766",
         "theme": "newGame",
         "qrBox": {
-          "x": 949,
-          "y": 375.8,
-          "width": 252.7,
-          "height": 279.4,
-          "normX": 0.659,
-          "normY": 0.3758,
-          "normWidth": 0.1755,
-          "normHeight": 0.2794
+          "x": 948.5,
+          "y": 378.6,
+          "width": 252.2,
+          "height": 278.8,
+          "normX": 0.6587,
+          "normY": 0.3786,
+          "normWidth": 0.1751,
+          "normHeight": 0.2788
         }
       },
       "id": 16,
-      "durationMs": 3888
+      "durationMs": 3896
     }
   ]
 }

@@ -3,7 +3,7 @@
   "slug": "03-first-person-sky",
   "title": "Episode 3 — 1st-Person Rotating-Sky View & Classic Mode",
   "projectName": "Chromatic Invaders",
-  "generatedAt": "2026-12-17T04:00:04.898Z",
+  "generatedAt": "2026-12-17T13:38:35.687Z",
   "stats": {
     "sectionsTotal": 1,
     "sectionsPassed": 1,
@@ -17,7 +17,7 @@
     "ttsProvider": "elevenlabs",
     "ttsVoice": "eVbXsk380msCd98VvvmQ",
     "ttsModel": "eleven_v4",
-    "durationSec": 55.36,
+    "durationSec": 55.56,
     "cueCount": 5
   },
   "timelineRelPath": "timeline.json",
@@ -45,7 +45,7 @@
           "alt": "Classic Arcade mode with flat horizontal invader march and Chromatic styling."
         }
       ],
-      "durationMs": 53883
+      "durationMs": 54147
     }
   ]
 }

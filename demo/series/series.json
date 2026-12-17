@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "projectName": "Chromatic Invaders",
-  "generatedAt": "2026-12-17T04:01:09.290Z",
+  "generatedAt": "2026-12-17T13:39:39.979Z",
   "episodes": [
     {
       "slug": "01-first-orbit",
       "title": "Episode 1 — First Orbit & Orbital Curveballs",
-      "duration": "64.4s",
-      "durationSec": 64.36,
+      "duration": "64.2s",
+      "durationSec": 64.2,
       "provider": "elevenlabs",
       "cueCount": 6,
       "hasVideo": true,
@@ -20,8 +20,8 @@
     {
       "slug": "02-gravity-deflectors",
       "title": "Episode 2 — Gravitational Deflectors & Slingshots",
-      "duration": "57.9s",
-      "durationSec": 57.88,
+      "duration": "57.8s",
+      "durationSec": 57.84,
       "provider": "elevenlabs",
       "cueCount": 5,
       "hasVideo": true,
@@ -34,8 +34,8 @@
     {
       "slug": "03-first-person-sky",
       "title": "Episode 3 — 1st-Person Rotating-Sky View & Classic Mode",
-      "duration": "55.4s",
-      "durationSec": 55.36,
+      "duration": "55.6s",
+      "durationSec": 55.56,
       "provider": "elevenlabs",
       "cueCount": 5,
       "hasVideo": true,
