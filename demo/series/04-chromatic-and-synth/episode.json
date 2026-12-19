@@ -29,19 +29,19 @@
         {
           "kind": "screenshot",
           "text": "Spectrum dropdown with Amber CRT palette selected and Lock Theme enabled.",
-          "imageRelPath": "screenshots/01-spectrum-amber-crt.png",
+          "imageRelPath": "screenshots/01-spectrum-amber-crt.webp",
           "alt": "Spectrum dropdown with Amber CRT palette selected and Lock Theme enabled."
         },
         {
           "kind": "screenshot",
           "text": "Live Tartlet procedural soundtrack drawer.",
-          "imageRelPath": "screenshots/02-live-tartlet-synth.png",
+          "imageRelPath": "screenshots/02-live-tartlet-synth.webp",
           "alt": "Live Tartlet procedural soundtrack drawer."
         },
         {
           "kind": "screenshot",
           "text": "Controls and orbital tactics reference modal.",
-          "imageRelPath": "screenshots/03-help-modal.png",
+          "imageRelPath": "screenshots/03-help-modal.webp",
           "alt": "Controls and orbital tactics reference modal."
         }
       ],

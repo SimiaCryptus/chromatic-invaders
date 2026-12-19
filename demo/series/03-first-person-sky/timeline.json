@@ -180,7 +180,7 @@
       "data": {
         "slug": "fpv-rotating-sky",
         "narrative": "1st-Person View: rotating meridian sky dome, horizon banking, and descending invaders.",
-        "imageRelPath": "screenshots/01-fpv-rotating-sky.png",
+        "imageRelPath": "screenshots/01-fpv-rotating-sky.webp",
         "index": 1
       },
       "id": 6,
@@ -208,7 +208,7 @@
       "data": {
         "slug": "fpv-radar-action",
         "narrative": "1st-Person View with 360-degree polar mini-radar and glowing gravity pod overhead.",
-        "imageRelPath": "screenshots/02-fpv-radar-action.png",
+        "imageRelPath": "screenshots/02-fpv-radar-action.webp",
         "index": 2
       },
       "id": 8,
@@ -236,7 +236,7 @@
       "data": {
         "slug": "classic-arcade-mode",
         "narrative": "Classic Arcade mode with flat horizontal invader march and Chromatic styling.",
-        "imageRelPath": "screenshots/03-classic-arcade-mode.png",
+        "imageRelPath": "screenshots/03-classic-arcade-mode.webp",
         "index": 3
       },
       "id": 10,

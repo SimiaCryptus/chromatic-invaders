@@ -29,19 +29,19 @@
         {
           "kind": "screenshot",
           "text": "1st-Person View: rotating meridian sky dome, horizon banking, and descending invaders.",
-          "imageRelPath": "screenshots/01-fpv-rotating-sky.png",
+          "imageRelPath": "screenshots/01-fpv-rotating-sky.webp",
           "alt": "1st-Person View: rotating meridian sky dome, horizon banking, and descending invaders."
         },
         {
           "kind": "screenshot",
           "text": "1st-Person View with 360-degree polar mini-radar and glowing gravity pod overhead.",
-          "imageRelPath": "screenshots/02-fpv-radar-action.png",
+          "imageRelPath": "screenshots/02-fpv-radar-action.webp",
           "alt": "1st-Person View with 360-degree polar mini-radar and glowing gravity pod overhead."
         },
         {
           "kind": "screenshot",
           "text": "Classic Arcade mode with flat horizontal invader march and Chromatic styling.",
-          "imageRelPath": "screenshots/03-classic-arcade-mode.png",
+          "imageRelPath": "screenshots/03-classic-arcade-mode.webp",
           "alt": "Classic Arcade mode with flat horizontal invader march and Chromatic styling."
         }
       ],

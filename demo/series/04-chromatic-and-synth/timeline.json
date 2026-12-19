@@ -244,7 +244,7 @@
       "data": {
         "slug": "spectrum-amber-crt",
         "narrative": "Spectrum dropdown with Amber CRT palette selected and Lock Theme enabled.",
-        "imageRelPath": "screenshots/01-spectrum-amber-crt.png",
+        "imageRelPath": "screenshots/01-spectrum-amber-crt.webp",
         "index": 1
       },
       "id": 8,
@@ -339,7 +339,7 @@
       "data": {
         "slug": "live-tartlet-synth",
         "narrative": "Live Tartlet procedural soundtrack drawer.",
-        "imageRelPath": "screenshots/02-live-tartlet-synth.png",
+        "imageRelPath": "screenshots/02-live-tartlet-synth.webp",
         "index": 2
       },
       "id": 12,
@@ -436,7 +436,7 @@
       "data": {
         "slug": "help-modal",
         "narrative": "Controls and orbital tactics reference modal.",
-        "imageRelPath": "screenshots/03-help-modal.png",
+        "imageRelPath": "screenshots/03-help-modal.webp",
         "index": 3
       },
       "id": 16,

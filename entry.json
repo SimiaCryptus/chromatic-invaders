@@ -9,12 +9,12 @@
   "readme": "COGNOTIK.md",
   "thumbnail": "logo.svg",
   "screenshots": [
-    "demo/series/01-first-orbit/screenshots/03-orbital-curveballs.png",
-    "demo/series/02-gravity-deflectors/screenshots/01-wave-3-singularity.png",
-    "demo/series/02-gravity-deflectors/screenshots/03-wave-7-prism-polarity.png",
-    "demo/series/03-first-person-sky/screenshots/01-fpv-rotating-sky.png",
-    "demo/series/03-first-person-sky/screenshots/03-classic-arcade-mode.png",
-    "demo/series/04-chromatic-and-synth/screenshots/01-spectrum-amber-crt.png"
+    "demo/series/01-first-orbit/screenshots/03-orbital-curveballs.webp",
+    "demo/series/02-gravity-deflectors/screenshots/01-wave-3-singularity.webp",
+    "demo/series/02-gravity-deflectors/screenshots/03-wave-7-prism-polarity.webp",
+    "demo/series/03-first-person-sky/screenshots/01-fpv-rotating-sky.webp",
+    "demo/series/03-first-person-sky/screenshots/03-classic-arcade-mode.webp",
+    "demo/series/04-chromatic-and-synth/screenshots/01-spectrum-amber-crt.webp"
   ],
   "display": "catalog-display.js",
   "order": 16,

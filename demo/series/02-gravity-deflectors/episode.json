@@ -29,19 +29,19 @@
         {
           "kind": "screenshot",
           "text": "Wave 3: Singularity Pods bending curved trajectories and laser trails.",
-          "imageRelPath": "screenshots/01-wave-3-singularity.png",
+          "imageRelPath": "screenshots/01-wave-3-singularity.webp",
           "alt": "Wave 3: Singularity Pods bending curved trajectories and laser trails."
         },
         {
           "kind": "screenshot",
           "text": "Wave 4: Repulsor Canopy with Antigrav Lenses shielding Nova Core clusters.",
-          "imageRelPath": "screenshots/02-wave-4-antigrav.png",
+          "imageRelPath": "screenshots/02-wave-4-antigrav.webp",
           "alt": "Wave 4: Repulsor Canopy with Antigrav Lenses shielding Nova Core clusters."
         },
         {
           "kind": "screenshot",
           "text": "Wave 7: Prism Polarity with reactive gravity wells that flip on Prism breaks.",
-          "imageRelPath": "screenshots/03-wave-7-prism-polarity.png",
+          "imageRelPath": "screenshots/03-wave-7-prism-polarity.webp",
           "alt": "Wave 7: Prism Polarity with reactive gravity wells that flip on Prism breaks."
         }
       ],

@@ -29,31 +29,31 @@
         {
           "kind": "screenshot",
           "text": "Title overlay with live orbital planet and top HUD.",
-          "imageRelPath": "screenshots/01-title-screen.png",
+          "imageRelPath": "screenshots/01-title-screen.webp",
           "alt": "Title overlay with live orbital planet and top HUD."
         },
         {
           "kind": "screenshot",
           "text": "Wave 1: First Orbit with five planetary bunker arcs.",
-          "imageRelPath": "screenshots/02-wave-1-start.png",
+          "imageRelPath": "screenshots/02-wave-1-start.webp",
           "alt": "Wave 1: First Orbit with five planetary bunker arcs."
         },
         {
           "kind": "screenshot",
           "text": "High-speed orbital strafing curving laser bolts tangentially across the sky.",
-          "imageRelPath": "screenshots/03-orbital-curveballs.png",
+          "imageRelPath": "screenshots/03-orbital-curveballs.webp",
           "alt": "High-speed orbital strafing curving laser bolts tangentially across the sky."
         },
         {
           "kind": "screenshot",
           "text": "Anchor Brake tightening the dispersion cone for pinpoint shots.",
-          "imageRelPath": "screenshots/04-anchor-snipe.png",
+          "imageRelPath": "screenshots/04-anchor-snipe.webp",
           "alt": "Anchor Brake tightening the dispersion cone for pinpoint shots."
         },
         {
           "kind": "screenshot",
           "text": "Paused overlay with mode and camera view selectors.",
-          "imageRelPath": "screenshots/05-paused-overlay.png",
+          "imageRelPath": "screenshots/05-paused-overlay.webp",
           "alt": "Paused overlay with mode and camera view selectors."
         }
       ],

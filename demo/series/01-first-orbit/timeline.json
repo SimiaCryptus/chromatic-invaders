@@ -98,7 +98,7 @@
       "data": {
         "slug": "title-screen",
         "narrative": "Title overlay with live orbital planet and top HUD.",
-        "imageRelPath": "screenshots/01-title-screen.png",
+        "imageRelPath": "screenshots/01-title-screen.webp",
         "index": 1
       },
       "id": 3,
@@ -160,7 +160,7 @@
       "data": {
         "slug": "wave-1-start",
         "narrative": "Wave 1: First Orbit with five planetary bunker arcs.",
-        "imageRelPath": "screenshots/02-wave-1-start.png",
+        "imageRelPath": "screenshots/02-wave-1-start.webp",
         "index": 2
       },
       "id": 6,
@@ -188,7 +188,7 @@
       "data": {
         "slug": "orbital-curveballs",
         "narrative": "High-speed orbital strafing curving laser bolts tangentially across the sky.",
-        "imageRelPath": "screenshots/03-orbital-curveballs.png",
+        "imageRelPath": "screenshots/03-orbital-curveballs.webp",
         "index": 3
       },
       "id": 8,
@@ -216,7 +216,7 @@
       "data": {
         "slug": "anchor-snipe",
         "narrative": "Anchor Brake tightening the dispersion cone for pinpoint shots.",
-        "imageRelPath": "screenshots/04-anchor-snipe.png",
+        "imageRelPath": "screenshots/04-anchor-snipe.webp",
         "index": 4
       },
       "id": 10,
@@ -278,7 +278,7 @@
       "data": {
         "slug": "paused-overlay",
         "narrative": "Paused overlay with mode and camera view selectors.",
-        "imageRelPath": "screenshots/05-paused-overlay.png",
+        "imageRelPath": "screenshots/05-paused-overlay.webp",
         "index": 5
       },
       "id": 13,
