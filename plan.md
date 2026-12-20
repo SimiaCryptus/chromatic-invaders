@@ -211,19 +211,19 @@ Following [`chromatic-breakout/src/audio/audioManager.js`](../chromatic-breakout
 
 Fully compliant with [`docs/difficulty-standard.md`](../../docs/difficulty-standard.md) using standalone-safe `src/difficultySync.js` + `src/difficultyConfig.js` anchored at **`grade-10` (Normal)**:
 
-| Parameter                                            | `grade-3` (G3)  | `grade-6` (G6)  |      `grade-10` (Normal)      |   `hard`    |  `insane`   |
-| :--------------------------------------------------- | :-------------: | :-------------: | :---------------------------: | :---------: | :---------: |
-| **Starting Lives (Max)**                             |      5 (7)      |      4 (6)      |           **3 (5)**           |    2 (5)    |    1 (3)    |
-| **Invader March Speed**                              |     `0.60×`     |     `0.78×`     |          **`1.00×`**          |   `1.18×`   |   `1.45×`   |
-| **Enemy Fire Rate**                                  |     `0.45×`     |     `0.70×`     |          **`1.00×`**          |   `1.25×`   |   `1.60×`   |
-| **Enemy Bolt Speed**                                 |     `0.65×`     |     `0.82×`     |          **`1.00×`**          |   `1.15×`   |   `1.35×`   |
-| **Tangential Curve Factor ($\kappa_{\text{tang}}$)** | `0.35` (gentle) |     `0.55`      |          **`0.75`**           |   `0.82`    |   `0.90`    |
-| **Max Movement Spread ($\sigma_{\max}$)**            |   `0.025 rad`   |   `0.050 rad`   |        **`0.085 rad`**        | `0.105 rad` | `0.130 rad` |
-| **Deflector Field Strength**                         |     `0.55×`     |     `0.78×`     |          **`1.00×`**          |   `1.18×`   |   `1.40×`   |
-| **Deflector Max HP**                                 |        2        |        2        |             **3**             |      4      |      5      |
-| **Trajectory Aim Preview**                           | `full` (curved) | `full` (curved) | **`none`** _(short on G7–G9)_ |   `none`    |   `none`    |
-| **Powerup Drop Scale**                               |     `1.60×`     |     `1.30×`     |          **`1.00×`**          |   `0.80×`   |   `0.55×`   |
-| **Start with Phase Shield**                          |       Yes       |   No (`≤ G5`)   |            **No**             |     No      |     No      |
+| Parameter                                             | `grade-3` (G3)  | `grade-6` (G6)  |      `grade-10` (Normal)      |   `hard`    |  `insane`   |
+| :---------------------------------------------------- | :-------------: | :-------------: | :---------------------------: | :---------: | :---------: |
+| **Starting Lives (Max)**                              |      5 (7)      |      4 (6)      |           **3 (5)**           |    2 (5)    |    1 (3)    |
+| **Invader March Speed**                               |     `0.60×`     |     `0.78×`     |          **`1.00×`**          |   `1.18×`   |   `1.45×`   |
+| **Enemy Fire Rate**                                   |     `0.45×`     |     `0.70×`     |          **`1.00×`**          |   `1.25×`   |   `1.60×`   |
+| **Enemy Bolt Speed**                                  |     `0.65×`     |     `0.82×`     |          **`1.00×`**          |   `1.15×`   |   `1.35×`   |
+| **Tangential Curve Factor ($\kappa\_{\text{tang}}$)** | `0.35` (gentle) |     `0.55`      |          **`0.75`**           |   `0.82`    |   `0.90`    |
+| **Max Movement Spread ($\sigma\_{\max}$)**            |   `0.025 rad`   |   `0.050 rad`   |        **`0.085 rad`**        | `0.105 rad` | `0.130 rad` |
+| **Deflector Field Strength**                          |     `0.55×`     |     `0.78×`     |          **`1.00×`**          |   `1.18×`   |   `1.40×`   |
+| **Deflector Max HP**                                  |        2        |        2        |             **3**             |      4      |      5      |
+| **Trajectory Aim Preview**                            | `full` (curved) | `full` (curved) | **`none`** _(short on G7–G9)_ |   `none`    |   `none`    |
+| **Powerup Drop Scale**                                |     `1.60×`     |     `1.30×`     |          **`1.00×`**          |   `0.80×`   |   `0.55×`   |
+| **Start with Phase Shield**                           |       Yes       |   No (`≤ G5`)   |            **No**             |     No      |     No      |
 
 > **Pedagogical Clarity:** Younger players (`grade-3`..`grade-6`) see a live dotted **curved trajectory preview** showing exactly how their angular velocity and nearby gravitational deflectors bend their shot — turning orbital mechanics and gravity into an intuitive visual playground before removing the training wheels at `grade-10` (Normal).
 
