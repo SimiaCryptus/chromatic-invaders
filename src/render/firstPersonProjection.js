@@ -53,7 +53,10 @@ export function projectToSkyDome(
   const x = width * 0.5 + Math.sin(normAz * (Math.PI * 0.48)) * domeSpread;
 
   // Sky-dome arch curves outer azimuths gently downward toward the curved horizon
-  const archDrop = (1 - Math.cos(Math.min(Math.PI * 0.5, absRel))) * (height * 0.19) * (0.45 + 0.55 * (1 - Math.min(1, altitude)));
+  const archDrop =
+    (1 - Math.cos(Math.min(Math.PI * 0.5, absRel))) *
+    (height * 0.19) *
+    (0.45 + 0.55 * (1 - Math.min(1, altitude)));
   const y = baseY + archDrop;
 
   // Perspective scale grows dramatically as objects approach the surface
@@ -69,4 +72,3 @@ export function projectToSkyDome(
     horizonEdge: relTheta >= 0 ? 1 : -1,
   };
 }
-

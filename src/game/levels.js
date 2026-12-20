@@ -279,4 +279,3 @@ export function getLevelConfig(levelNumber) {
     maxDeflectors: Math.min(6, base.maxDeflectors + loopIndex),
   };
 }
-

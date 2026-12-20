@@ -29,7 +29,7 @@ async function captureWebp(page, outPath, maxWidth = 1280, quality = 82) {
       '1',
       outPath,
     ],
-    { input: png, stdio: ['pipe', 'ignore', 'pipe'] },
+    { input: png, stdio: ['pipe', 'ignore', 'pipe'] }
   );
 }
 

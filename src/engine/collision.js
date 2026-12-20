@@ -132,4 +132,3 @@ export function repairNearestBunker(bunkers, refCoord, classicMode = false, frac
   }
   return fixed;
 }
-

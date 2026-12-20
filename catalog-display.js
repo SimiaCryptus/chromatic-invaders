@@ -85,4 +85,3 @@ export function createCatalogDisplay({ THREE, group }) {
     },
   };
 }
-

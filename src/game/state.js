@@ -427,8 +427,10 @@ export class GameState {
     if (this.phase !== 'playing') return;
 
     // Timers
-    if (this.invulnerableTimer > 0) this.invulnerableTimer = Math.max(0, this.invulnerableTimer - dt);
-    if (this.ship.fireCooldown > 0) this.ship.fireCooldown = Math.max(0, this.ship.fireCooldown - dt);
+    if (this.invulnerableTimer > 0)
+      this.invulnerableTimer = Math.max(0, this.invulnerableTimer - dt);
+    if (this.ship.fireCooldown > 0)
+      this.ship.fireCooldown = Math.max(0, this.ship.fireCooldown - dt);
     if (this.comboTimer > 0) {
       this.comboTimer -= dt;
       if (this.comboTimer <= 0) {
@@ -592,7 +594,8 @@ export class GameState {
 
     // Prefer strikers or front-line invaders
     const shooter = alive[Math.floor(this.rng() * alive.length)];
-    const boltSpeed = 245 * this.difficulty.enemyBoltSpeedScale * (shooter.type === 'striker' ? 1.2 : 1);
+    const boltSpeed =
+      245 * this.difficulty.enemyBoltSpeedScale * (shooter.type === 'striker' ? 1.2 : 1);
 
     if (this.mode === 'classic') {
       this.enemyBolts.push({
@@ -606,7 +609,8 @@ export class GameState {
     } else {
       // Aim radially inward toward the planet center (with slight lead on strikers)
       const invAngle = Math.atan2(-shooter.y, -shooter.x);
-      const lead = shooter.type === 'striker' ? shortestAngleDiff(shooter.theta, this.ship.theta) * 0.14 : 0;
+      const lead =
+        shooter.type === 'striker' ? shortestAngleDiff(shooter.theta, this.ship.theta) * 0.14 : 0;
       const ang = invAngle + lead;
       this.enemyBolts.push({
         x: shooter.x,
@@ -696,13 +700,22 @@ export class GameState {
 
       // Bounds check
       if (this.mode === 'classic') {
-        if (shot.x < -20 || shot.x > CLASSIC_WIDTH + 20 || shot.y < -20 || shot.y > CLASSIC_HEIGHT + 20) {
+        if (
+          shot.x < -20 ||
+          shot.x > CLASSIC_WIDTH + 20 ||
+          shot.y < -20 ||
+          shot.y > CLASSIC_HEIGHT + 20
+        ) {
           shot.alive = false;
           continue;
         }
       } else {
         const r = Math.hypot(shot.x, shot.y);
-        if (r > MAX_ORBIT_RADIUS + 40 || (shot.age > 0.14 && r < PLANET_RADIUS - 4) || shot.age > 3.2) {
+        if (
+          r > MAX_ORBIT_RADIUS + 40 ||
+          (shot.age > 0.14 && r < PLANET_RADIUS - 4) ||
+          shot.age > 3.2
+        ) {
           shot.alive = false;
           continue;
         }
@@ -745,7 +758,11 @@ export class GameState {
       if (hitDeflector) continue;
 
       // UFO collision
-      if (this.ufo && this.ufo.alive && circlesOverlap(shot.x, shot.y, shot.radius, this.ufo.x, this.ufo.y, this.ufo.radius)) {
+      if (
+        this.ufo &&
+        this.ufo.alive &&
+        circlesOverlap(shot.x, shot.y, shot.radius, this.ufo.x, this.ufo.y, this.ufo.radius)
+      ) {
         shot.alive = false;
         this.stats.shotsHit++;
         const ufoPos = { x: this.ufo.x, y: this.ufo.y, r: this.ufo.r, theta: this.ufo.theta };
@@ -853,7 +870,10 @@ export class GameState {
     // Repulsor destruction also clears nearby enemy bolts
     if (deflector.polarity < 0) {
       for (const bolt of this.enemyBolts) {
-        if (Math.hypot(bolt.x - deflector.x, bolt.y - deflector.y) <= DEFLECTOR_SHOCKWAVE_RADIUS * 1.2) {
+        if (
+          Math.hypot(bolt.x - deflector.x, bolt.y - deflector.y) <=
+          DEFLECTOR_SHOCKWAVE_RADIUS * 1.2
+        ) {
           bolt.alive = false;
         }
       }
@@ -1000,7 +1020,12 @@ export class GameState {
 
   _triggerGameOver(reason) {
     this.phase = 'gameover';
-    this.emit('gameOver', { reason, score: this.score, highScore: this.highScore, level: this.levelNumber });
+    this.emit('gameOver', {
+      reason,
+      score: this.score,
+      highScore: this.highScore,
+      level: this.levelNumber,
+    });
   }
 
   getActivePowerupList() {
@@ -1017,4 +1042,3 @@ export class GameState {
     return list;
   }
 }
-

@@ -10,7 +10,17 @@ import {
   predictShotTrajectory,
 } from '../engine/polarPhysics.js';
 
-export function drawInvaderGlyph(ctx, x, y, radius, type, color, animPhase, hitFlash, rotation = 0) {
+export function drawInvaderGlyph(
+  ctx,
+  x,
+  y,
+  radius,
+  type,
+  color,
+  animPhase,
+  hitFlash,
+  rotation = 0
+) {
   ctx.save();
   ctx.translate(x, y);
   ctx.rotate(rotation);
@@ -168,7 +178,15 @@ export function renderOrbitalView(ctx, state, palette, effects, width, height, a
   ctx.lineWidth = 1.2;
   for (let i = -2; i <= 2; i++) {
     ctx.beginPath();
-    ctx.ellipse(0, 0, Math.max(10, Math.abs(i) * 28 + 18), PLANET_RADIUS, state.time * 0.08, 0, Math.PI * 2);
+    ctx.ellipse(
+      0,
+      0,
+      Math.max(10, Math.abs(i) * 28 + 18),
+      PLANET_RADIUS,
+      state.time * 0.08,
+      0,
+      Math.PI * 2
+    );
     ctx.stroke();
   }
   ctx.restore();
@@ -198,7 +216,7 @@ export function renderOrbitalView(ctx, state, palette, effects, width, height, a
     // Animated concentric lensing ripples
     const rippleCount = 3;
     for (let i = 0; i < rippleCount; i++) {
-      const phase = ((d.pulsePhase * 0.25 + i / rippleCount) % 1 + 1) % 1;
+      const phase = (((d.pulsePhase * 0.25 + i / rippleCount) % 1) + 1) % 1;
       const frac = d.polarity > 0 ? 1 - phase : phase;
       const rr = d.coreRadius + frac * (d.influenceRadius * 0.58);
       ctx.strokeStyle = baseColor;
@@ -430,4 +448,3 @@ export function renderOrbitalView(ctx, state, palette, effects, width, height, a
 
   ctx.restore();
 }
-

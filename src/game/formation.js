@@ -255,4 +255,3 @@ export class InvaderFormation {
     return { steppedBeat, beatIndex: this.stepTickIndex, breached };
   }
 }
-

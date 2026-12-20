@@ -75,4 +75,3 @@ export function rollPowerupType({ hasDeflectors = true, rng = Math.random } = {}
   }
   return pool[pool.length - 1];
 }
-

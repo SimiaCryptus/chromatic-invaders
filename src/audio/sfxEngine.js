@@ -86,7 +86,14 @@ export class SfxEngine {
 
   playSlingshot() {
     this._tone({ type: 'sine', freqStart: 320, freqEnd: 880, duration: 0.16, gain: 0.14 });
-    this._tone({ type: 'triangle', freqStart: 660, freqEnd: 1320, duration: 0.14, gain: 0.08, delay: 0.05 });
+    this._tone({
+      type: 'triangle',
+      freqStart: 660,
+      freqEnd: 1320,
+      duration: 0.14,
+      gain: 0.08,
+      delay: 0.05,
+    });
   }
 
   playDeflectorHit() {
@@ -95,7 +102,14 @@ export class SfxEngine {
 
   playDeflectorShatter() {
     this._tone({ type: 'sawtooth', freqStart: 340, freqEnd: 65, duration: 0.28, gain: 0.2 });
-    this._tone({ type: 'sine', freqStart: 920, freqEnd: 220, duration: 0.22, gain: 0.12, delay: 0.03 });
+    this._tone({
+      type: 'sine',
+      freqStart: 920,
+      freqEnd: 220,
+      duration: 0.22,
+      gain: 0.12,
+      delay: 0.03,
+    });
   }
 
   playNova() {
@@ -104,7 +118,14 @@ export class SfxEngine {
 
   playPowerup() {
     this._tone({ type: 'triangle', freqStart: 440, freqEnd: 660, duration: 0.1, gain: 0.14 });
-    this._tone({ type: 'triangle', freqStart: 660, freqEnd: 990, duration: 0.14, gain: 0.14, delay: 0.08 });
+    this._tone({
+      type: 'triangle',
+      freqStart: 660,
+      freqEnd: 990,
+      duration: 0.14,
+      gain: 0.14,
+      delay: 0.08,
+    });
   }
 
   playPlayerHit() {
@@ -117,13 +138,27 @@ export class SfxEngine {
 
   playUfo() {
     this._tone({ type: 'sine', freqStart: 520, freqEnd: 680, duration: 0.16, gain: 0.09 });
-    this._tone({ type: 'sine', freqStart: 680, freqEnd: 520, duration: 0.16, gain: 0.09, delay: 0.16 });
+    this._tone({
+      type: 'sine',
+      freqStart: 680,
+      freqEnd: 520,
+      duration: 0.16,
+      gain: 0.09,
+      delay: 0.16,
+    });
   }
 
   playStageClear() {
     const notes = [440, 554.37, 659.25, 880];
     notes.forEach((n, idx) => {
-      this._tone({ type: 'triangle', freqStart: n, freqEnd: n * 1.02, duration: 0.18, gain: 0.14, delay: idx * 0.08 });
+      this._tone({
+        type: 'triangle',
+        freqStart: n,
+        freqEnd: n * 1.02,
+        duration: 0.18,
+        gain: 0.14,
+        delay: idx * 0.08,
+      });
     });
   }
 
@@ -133,4 +168,3 @@ export class SfxEngine {
     this._tone({ type: 'triangle', freqStart: f, freqEnd: f * 0.92, duration: 0.07, gain: 0.07 });
   }
 }
-

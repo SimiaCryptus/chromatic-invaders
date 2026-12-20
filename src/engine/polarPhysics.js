@@ -58,7 +58,12 @@ export function cartesianToPolar(x, y) {
  */
 export function computeSpreadAngle(
   omega,
-  { maxOmega = BASE_MAX_ANGULAR_SPEED, minSpread = 0.005, maxSpread = 0.085, stabilized = false } = {}
+  {
+    maxOmega = BASE_MAX_ANGULAR_SPEED,
+    minSpread = 0.005,
+    maxSpread = 0.085,
+    stabilized = false,
+  } = {}
 ) {
   if (stabilized) return 0;
   const speedRatio = Math.min(1, Math.abs(omega) / Math.max(0.01, maxOmega));
@@ -201,4 +206,3 @@ export function predictShotTrajectory(
   }
   return points;
 }
-

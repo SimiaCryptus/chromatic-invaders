@@ -44,9 +44,7 @@ export function renderFirstPersonView(
   if (alpha <= 0.005) return;
 
   const shipTheta = state.ship.theta;
-  const bankAngle = reducedMotion
-    ? 0
-    : -Math.max(-0.11, Math.min(0.11, state.ship.omega * 0.042));
+  const bankAngle = reducedMotion ? 0 : -Math.max(-0.11, Math.min(0.11, state.ship.omega * 0.042));
 
   ctx.save();
   ctx.globalAlpha = alpha;
@@ -137,7 +135,7 @@ export function renderFirstPersonView(
     ctx.save();
     ctx.translate(p.x, p.y);
     for (let i = 0; i < 3; i++) {
-      const phase = ((d.pulsePhase * 0.25 + i / 3) % 1 + 1) % 1;
+      const phase = (((d.pulsePhase * 0.25 + i / 3) % 1) + 1) % 1;
       const frac = d.polarity > 0 ? 1 - phase : phase;
       const rr = coreR + frac * coreR * 3.1;
       ctx.strokeStyle = baseColor;
@@ -451,4 +449,3 @@ function drawPolarMiniRadar(ctx, state, palette, cx, cy, r) {
 
   ctx.restore();
 }
-

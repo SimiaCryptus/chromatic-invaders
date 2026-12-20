@@ -70,4 +70,3 @@ export function getDifficultyConfig(levelOrId = 'grade-10') {
     aimGuide,
   });
 }
-

@@ -43,4 +43,3 @@ Open **http://localhost:8080** in your browser.
 | `./check` | `npm run check` | Runs format, lint, theme/audio checks, tests, and build |
 
 Licensed under the [Apache License 2.0](LICENSE).
-

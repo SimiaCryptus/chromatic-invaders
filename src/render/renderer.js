@@ -236,9 +236,7 @@ export class Renderer {
     let x = 14;
     const y = height - 22;
     for (const p of active) {
-      const text = Number.isFinite(p.remaining)
-        ? `${p.label} ${p.remaining.toFixed(1)}s`
-        : p.label;
+      const text = Number.isFinite(p.remaining) ? `${p.label} ${p.remaining.toFixed(1)}s` : p.label;
       const w = ctx.measureText(text).width + 16;
       ctx.fillStyle = palette.surface1;
       ctx.globalAlpha = 0.85;
@@ -258,4 +256,3 @@ export class Renderer {
     ctx.restore();
   }
 }
-

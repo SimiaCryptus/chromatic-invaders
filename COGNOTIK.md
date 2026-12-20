@@ -55,4 +55,3 @@ Your mode (`?mode=`), camera view (`?view=`), starting stage (`?level=`), diffic
 ## Have an idea? Make it real on GitHub
 
 Chromatic Invaders is open source on [GitHub](https://github.com/acharneski/chromatic-invaders). Whether you spot a bug, want to suggest a new invader or gravity twist, or want to fork the game and build your own waves, you're warmly invited to jump in — sharing a rough idea in an issue is just as welcome as a pull request.
-

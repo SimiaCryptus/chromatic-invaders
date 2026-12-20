@@ -1,9 +1,7 @@
 {
   "id": "chromatic-invaders",
   "title": "Chromatic Invaders",
-  "tags": [
-    "Arcade & Rhythm"
-  ],
+  "tags": ["Arcade & Rhythm"],
   "category": "game",
   "href": "index.html",
   "readme": "COGNOTIK.md",
@@ -23,4 +21,3 @@
   "launchLabel": "Play Chromatic Invaders",
   "pitch": "Orbit a glowing planet to fend off descending invader shells as live colors and music react to your play, bending shots around destroyable gravity pods and rotating the sky overhead in 1st-person view."
 }
-
