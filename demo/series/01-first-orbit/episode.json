@@ -3,7 +3,7 @@
   "slug": "01-first-orbit",
   "title": "Episode 1 — First Orbit & Orbital Curveballs",
   "projectName": "Chromatic Invaders",
-  "generatedAt": "2026-12-17T13:36:34.276Z",
+  "generatedAt": "2026-12-25T04:37:32.528Z",
   "stats": {
     "sectionsTotal": 1,
     "sectionsPassed": 1,
@@ -17,7 +17,7 @@
     "ttsProvider": "elevenlabs",
     "ttsVoice": "eVbXsk380msCd98VvvmQ",
     "ttsModel": "eleven_v4",
-    "durationSec": 64.2,
+    "durationSec": 67.36,
     "cueCount": 6
   },
   "timelineRelPath": "timeline.json",
@@ -57,7 +57,7 @@
           "alt": "Paused overlay with mode and camera view selectors."
         }
       ],
-      "durationMs": 62826
+      "durationMs": 66014
     }
   ]
 }

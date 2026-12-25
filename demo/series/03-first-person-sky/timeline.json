@@ -3,8 +3,8 @@
   "slug": "03-first-person-sky",
   "title": "Episode 3 — 1st-Person Rotating-Sky View & Classic Mode",
   "projectName": "Chromatic Invaders",
-  "generatedAt": "2026-12-17T13:38:35.685Z",
-  "clockOriginEpochMs": 1797514656269,
+  "generatedAt": "2026-12-25T04:40:13.982Z",
+  "clockOriginEpochMs": 1798173550325,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 55560,
-    "rawVideoDurationMs": 55040
+    "durationMs": 57360,
+    "rawVideoDurationMs": 56840
   },
   "segments": {
     "introSplash": {
       "startMs": 2,
-      "endMs": 2509,
-      "durationMs": 2507,
+      "endMs": 2490,
+      "durationMs": 2488,
       "label": "1st-Person Rotating-Sky View"
     },
     "gameplay": {
-      "startMs": 2509,
-      "endMs": 50205,
-      "durationMs": 47696,
+      "startMs": 2490,
+      "endMs": 51909,
+      "durationMs": 49419,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 50205,
-      "endMs": 54082,
-      "durationMs": 3877,
+      "startMs": 51909,
+      "endMs": 55790,
+      "durationMs": 3881,
       "label": "Explore Chromatic Invaders"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 3: Seamless Orbital to 1st-Person Rotating Sky and Classic Arcade mode",
         "status": "passed",
         "startMs": 0,
-        "endMs": 54085,
-        "durationMs": 54147
+        "endMs": 55791,
+        "durationMs": 55866
       }
     ]
   },
@@ -50,7 +50,7 @@
       "kind": "splash_intro",
       "label": "1st-Person Rotating-Sky View",
       "startMs": 2,
-      "endMs": 2509,
+      "endMs": 2490,
       "box": {
         "x": 166.1,
         "y": 311,
@@ -74,26 +74,26 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2507
+      "durationMs": 2488
     },
     {
       "kind": "click",
       "label": "btn-primary",
-      "startMs": 4125,
-      "endMs": 4693,
+      "startMs": 4405,
+      "endMs": 5001,
       "point": {
         "x": 720,
-        "y": 666.3,
+        "y": 647.8,
         "normX": 0.5,
-        "normY": 0.6663
+        "normY": 0.6478
       },
       "box": {
         "x": 636.5,
-        "y": 645.3,
+        "y": 626.8,
         "width": 167,
         "height": 42,
         "normX": 0.442,
-        "normY": 0.6453,
+        "normY": 0.6268,
         "normWidth": 0.116,
         "normHeight": 0.042
       },
@@ -105,17 +105,17 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 2630
+        "glideStartMs": 2609
       },
       "id": 2,
-      "durationMs": 568
+      "durationMs": 596
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 4721,
-      "endMs": 12001,
-      "durationMs": 7280,
+      "startMs": 5019,
+      "endMs": 12379,
+      "durationMs": 7360,
       "data": {
         "cueIndex": 1,
         "text": "Press V or click the View button at any moment to drop onto the planet surface in First-Person Rotating-Sky View.",
@@ -127,21 +127,21 @@
     {
       "kind": "click",
       "label": "btn-view",
-      "startMs": 5460,
-      "endMs": 5950,
+      "startMs": 5918,
+      "endMs": 6422,
       "point": {
         "x": 1004.8,
-        "y": 61,
+        "y": 24,
         "normX": 0.6977,
-        "normY": 0.061
+        "normY": 0.024
       },
       "box": {
         "x": 951.4,
-        "y": 45,
+        "y": 8,
         "width": 106.7,
         "height": 32,
         "normX": 0.6607,
-        "normY": 0.045,
+        "normY": 0.008,
         "normWidth": 0.0741,
         "normHeight": 0.032
       },
@@ -153,17 +153,17 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 4721
+        "glideStartMs": 5019
       },
       "id": 4,
-      "durationMs": 490
+      "durationMs": 504
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 12467,
-      "endMs": 22467,
-      "durationMs": 10000,
+      "startMs": 12838,
+      "endMs": 22998,
+      "durationMs": 10160,
       "data": {
         "cueIndex": 2,
         "text": "As you orbit around the planet, the entire starfield, meridian sky grid, approaching invader shells, and gravitational lensing rings rotate smoothly overhead.",
@@ -175,8 +175,8 @@
     {
       "kind": "screenshot",
       "label": "fpv-rotating-sky",
-      "startMs": 22940,
-      "endMs": 23097,
+      "startMs": 23474,
+      "endMs": 24122,
       "data": {
         "slug": "fpv-rotating-sky",
         "narrative": "1st-Person View: rotating meridian sky dome, horizon banking, and descending invaders.",
@@ -184,13 +184,13 @@
         "index": 1
       },
       "id": 6,
-      "durationMs": 157
+      "durationMs": 648
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 23097,
-      "endMs": 31577,
+      "startMs": 24122,
+      "endMs": 32602,
       "durationMs": 8480,
       "data": {
         "cueIndex": 3,
@@ -203,8 +203,8 @@
     {
       "kind": "screenshot",
       "label": "fpv-radar-action",
-      "startMs": 32044,
-      "endMs": 32191,
+      "startMs": 33085,
+      "endMs": 33672,
       "data": {
         "slug": "fpv-radar-action",
         "narrative": "1st-Person View with 360-degree polar mini-radar and glowing gravity pod overhead.",
@@ -212,14 +212,14 @@
         "index": 2
       },
       "id": 8,
-      "durationMs": 147
+      "durationMs": 587
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 32191,
-      "endMs": 41071,
-      "durationMs": 8880,
+      "startMs": 33672,
+      "endMs": 42392,
+      "durationMs": 8720,
       "data": {
         "cueIndex": 4,
         "text": "Want pure retro nostalgia? Switch to Classic Arcade mode for a flat horizontal formation with the same live colors, audio, and deflectors.",
@@ -231,8 +231,8 @@
     {
       "kind": "screenshot",
       "label": "classic-arcade-mode",
-      "startMs": 41540,
-      "endMs": 41655,
+      "startMs": 42852,
+      "endMs": 43360,
       "data": {
         "slug": "classic-arcade-mode",
         "narrative": "Classic Arcade mode with flat horizontal invader march and Chromatic styling.",
@@ -240,13 +240,13 @@
         "index": 3
       },
       "id": 10,
-      "durationMs": 115
+      "durationMs": 508
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 41655,
-      "endMs": 49735,
+      "startMs": 43361,
+      "endMs": 51441,
       "durationMs": 8080,
       "data": {
         "cueIndex": 5,
@@ -259,8 +259,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Chromatic Invaders",
-      "startMs": 50205,
-      "endMs": 54082,
+      "startMs": 51909,
+      "endMs": 55790,
       "box": {
         "x": 168.4,
         "y": 245.9,
@@ -288,7 +288,7 @@
         }
       },
       "id": 12,
-      "durationMs": 3877
+      "durationMs": 3881
     }
   ]
 }

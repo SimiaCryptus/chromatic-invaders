@@ -3,8 +3,8 @@
   "slug": "04-chromatic-and-synth",
   "title": "Episode 4 — Live Chromatic Spectrum & Adaptive Synth",
   "projectName": "Chromatic Invaders",
-  "generatedAt": "2026-12-17T13:39:39.786Z",
-  "clockOriginEpochMs": 1797514715769,
+  "generatedAt": "2026-12-25T04:41:38.663Z",
+  "clockOriginEpochMs": 1798173630988,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 59120,
-    "rawVideoDurationMs": 58600
+    "durationMs": 61320,
+    "rawVideoDurationMs": 60800
   },
   "segments": {
     "introSplash": {
-      "startMs": 2,
+      "startMs": 3,
       "endMs": 2492,
-      "durationMs": 2490,
+      "durationMs": 2489,
       "label": "Chromatic Spectrum & Adaptive Synth"
     },
     "gameplay": {
       "startMs": 2492,
-      "endMs": 54690,
-      "durationMs": 52198,
+      "endMs": 56847,
+      "durationMs": 54355,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 54690,
-      "endMs": 58572,
-      "durationMs": 3882,
+      "startMs": 56847,
+      "endMs": 60750,
+      "durationMs": 3903,
       "label": "Explore Chromatic Invaders"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 4: Spectrum palette switching, Lock Theme, live Tartlet Synth drawer, and Help",
         "status": "passed",
         "startMs": 0,
-        "endMs": 58574,
-        "durationMs": 58639
+        "endMs": 60752,
+        "durationMs": 60831
       }
     ]
   },
@@ -49,7 +49,7 @@
     {
       "kind": "splash_intro",
       "label": "Chromatic Spectrum & Adaptive Synth",
-      "startMs": 2,
+      "startMs": 3,
       "endMs": 2492,
       "box": {
         "x": 167.2,
@@ -74,26 +74,26 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2490
+      "durationMs": 2489
     },
     {
       "kind": "click",
       "label": "btn-primary",
-      "startMs": 4020,
-      "endMs": 4525,
+      "startMs": 4512,
+      "endMs": 5105,
       "point": {
         "x": 720,
-        "y": 666.3,
+        "y": 647.8,
         "normX": 0.5,
-        "normY": 0.6663
+        "normY": 0.6478
       },
       "box": {
         "x": 636.5,
-        "y": 645.3,
+        "y": 626.8,
         "width": 167,
         "height": 42,
         "normX": 0.442,
-        "normY": 0.6453,
+        "normY": 0.6268,
         "normWidth": 0.116,
         "normHeight": 0.042
       },
@@ -105,16 +105,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 2625
+        "glideStartMs": 2609
       },
       "id": 2,
-      "durationMs": 505
+      "durationMs": 593
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 5466,
-      "endMs": 14186,
+      "startMs": 6039,
+      "endMs": 14759,
       "durationMs": 8720,
       "data": {
         "cueIndex": 1,
@@ -127,8 +127,8 @@
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 14644,
-      "endMs": 24564,
+      "startMs": 15214,
+      "endMs": 25134,
       "durationMs": 9920,
       "data": {
         "cueIndex": 2,
@@ -141,21 +141,21 @@
     {
       "kind": "click",
       "label": "Spectrum",
-      "startMs": 15392,
-      "endMs": 15809,
+      "startMs": 15974,
+      "endMs": 16383,
       "point": {
         "x": 1345.2,
-        "y": 61,
+        "y": 24,
         "normX": 0.9342,
-        "normY": 0.061
+        "normY": 0.024
       },
       "box": {
         "x": 1302.4,
-        "y": 45,
+        "y": 8,
         "width": 85.6,
         "height": 32,
         "normX": 0.9044,
-        "normY": 0.045,
+        "normY": 0.008,
         "normWidth": 0.0595,
         "normHeight": 0.032
       },
@@ -166,29 +166,29 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 14645
+        "glideStartMs": 15214
       },
       "id": 5,
-      "durationMs": 417
+      "durationMs": 409
     },
     {
       "kind": "click",
       "label": "Amber Crt",
-      "startMs": 16565,
-      "endMs": 17002,
+      "startMs": 17114,
+      "endMs": 17535,
       "point": {
         "x": 1278,
-        "y": 322.5,
+        "y": 285.5,
         "normX": 0.8875,
-        "normY": 0.3225
+        "normY": 0.2855
       },
       "box": {
         "x": 1179,
-        "y": 427,
+        "y": 390,
         "width": 198,
         "height": 29,
         "normX": 0.8188,
-        "normY": 0.427,
+        "normY": 0.39,
         "normWidth": 0.1375,
         "normHeight": 0.029
       },
@@ -199,29 +199,29 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 15817
+        "glideStartMs": 16391
       },
       "id": 6,
-      "durationMs": 437
+      "durationMs": 421
     },
     {
       "kind": "click",
       "label": "toggle-lock-theme",
-      "startMs": 17734,
-      "endMs": 18114,
+      "startMs": 18244,
+      "endMs": 18650,
       "point": {
         "x": 1189.5,
-        "y": 103.5,
+        "y": 66.5,
         "normX": 0.826,
-        "normY": 0.1035
+        "normY": 0.0665
       },
       "box": {
         "x": 1183,
-        "y": 97,
+        "y": 60,
         "width": 13,
         "height": 13,
         "normX": 0.8215,
-        "normY": 0.097,
+        "normY": 0.06,
         "normWidth": 0.009,
         "normHeight": 0.013
       },
@@ -231,16 +231,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 17002
+        "glideStartMs": 17535
       },
       "id": 7,
-      "durationMs": 380
+      "durationMs": 406
     },
     {
       "kind": "screenshot",
       "label": "spectrum-amber-crt",
-      "startMs": 25027,
-      "endMs": 25171,
+      "startMs": 25596,
+      "endMs": 26187,
       "data": {
         "slug": "spectrum-amber-crt",
         "narrative": "Spectrum dropdown with Amber CRT palette selected and Lock Theme enabled.",
@@ -248,26 +248,26 @@
         "index": 1
       },
       "id": 8,
-      "durationMs": 144
+      "durationMs": 591
     },
     {
       "kind": "click",
       "label": "Spectrum",
-      "startMs": 25886,
-      "endMs": 26213,
+      "startMs": 26888,
+      "endMs": 27208,
       "point": {
         "x": 1345.2,
-        "y": 61,
+        "y": 24,
         "normX": 0.9342,
-        "normY": 0.061
+        "normY": 0.024
       },
       "box": {
         "x": 1302.4,
-        "y": 45,
+        "y": 8,
         "width": 85.6,
         "height": 32,
         "normX": 0.9044,
-        "normY": 0.045,
+        "normY": 0.008,
         "normWidth": 0.0595,
         "normHeight": 0.032
       },
@@ -278,17 +278,17 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 25172
+        "glideStartMs": 26188
       },
       "id": 9,
-      "durationMs": 327
+      "durationMs": 320
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 26213,
-      "endMs": 35573,
-      "durationMs": 9360,
+      "startMs": 27208,
+      "endMs": 36488,
+      "durationMs": 9280,
       "data": {
         "cueIndex": 3,
         "text": "Click Synth to open the live Tartlet player and watch the accelerating four-note heartbeat bassline, sky pad, and gravity hum respond in real time.",
@@ -300,21 +300,21 @@
     {
       "kind": "click",
       "label": "btn-audio-drawer",
-      "startMs": 26946,
-      "endMs": 27385,
+      "startMs": 27926,
+      "endMs": 28364,
       "point": {
         "x": 1264,
-        "y": 61,
+        "y": 24,
         "normX": 0.8778,
-        "normY": 0.061
+        "normY": 0.024
       },
       "box": {
         "x": 1233.7,
-        "y": 45,
+        "y": 8,
         "width": 60.7,
         "height": 32,
         "normX": 0.8567,
-        "normY": 0.045,
+        "normY": 0.008,
         "normWidth": 0.0422,
         "normHeight": 0.032
       },
@@ -326,16 +326,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 26213
+        "glideStartMs": 27208
       },
       "id": 11,
-      "durationMs": 439
+      "durationMs": 438
     },
     {
       "kind": "screenshot",
       "label": "live-tartlet-synth",
-      "startMs": 36042,
-      "endMs": 36172,
+      "startMs": 36961,
+      "endMs": 37519,
       "data": {
         "slug": "live-tartlet-synth",
         "narrative": "Live Tartlet procedural soundtrack drawer.",
@@ -343,13 +343,13 @@
         "index": 2
       },
       "id": 12,
-      "durationMs": 130
+      "durationMs": 558
     },
     {
       "kind": "click",
       "label": "btn-close-audio",
-      "startMs": 36847,
-      "endMs": 37166,
+      "startMs": 38404,
+      "endMs": 38758,
       "point": {
         "x": 1384,
         "y": 835.6,
@@ -374,16 +374,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 36173
+        "glideStartMs": 37520
       },
       "id": 13,
-      "durationMs": 319
+      "durationMs": 354
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 37166,
-      "endMs": 45566,
+      "startMs": 38758,
+      "endMs": 47158,
       "durationMs": 8400,
       "data": {
         "cueIndex": 4,
@@ -396,21 +396,21 @@
     {
       "kind": "click",
       "label": "btn-help",
-      "startMs": 37901,
-      "endMs": 38328,
+      "startMs": 39582,
+      "endMs": 40053,
       "point": {
         "x": 1411,
-        "y": 61,
+        "y": 24,
         "normX": 0.9799,
-        "normY": 0.061
+        "normY": 0.024
       },
       "box": {
         "x": 1396,
-        "y": 45,
+        "y": 8,
         "width": 30,
         "height": 32,
         "normX": 0.9694,
-        "normY": 0.045,
+        "normY": 0.008,
         "normWidth": 0.0208,
         "normHeight": 0.032
       },
@@ -423,16 +423,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 37166
+        "glideStartMs": 38758
       },
       "id": 15,
-      "durationMs": 427
+      "durationMs": 471
     },
     {
       "kind": "screenshot",
       "label": "help-modal",
-      "startMs": 46039,
-      "endMs": 46163,
+      "startMs": 47622,
+      "endMs": 48193,
       "data": {
         "slug": "help-modal",
         "narrative": "Controls and orbital tactics reference modal.",
@@ -440,13 +440,13 @@
         "index": 3
       },
       "id": 16,
-      "durationMs": 124
+      "durationMs": 571
     },
     {
       "kind": "click",
       "label": "btn-close-help",
-      "startMs": 46871,
-      "endMs": 47181,
+      "startMs": 49062,
+      "endMs": 49421,
       "point": {
         "x": 930,
         "y": 348.6,
@@ -471,17 +471,17 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 46163
+        "glideStartMs": 48194
       },
       "id": 17,
-      "durationMs": 310
+      "durationMs": 359
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 47181,
-      "endMs": 54221,
-      "durationMs": 7040,
+      "startMs": 49421,
+      "endMs": 56381,
+      "durationMs": 6960,
       "data": {
         "cueIndex": 5,
         "text": "Open Chromatic Invaders in any browser — no installs, no accounts, just orbit, curve, and defend.",
@@ -493,8 +493,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Chromatic Invaders",
-      "startMs": 54690,
-      "endMs": 58572,
+      "startMs": 56847,
+      "endMs": 60750,
       "box": {
         "x": 168.4,
         "y": 245.9,
@@ -511,18 +511,18 @@
         "installCmd": "python3 -m http.server 8766",
         "theme": "amberCrt",
         "qrBox": {
-          "x": 949,
-          "y": 375.8,
-          "width": 252.7,
-          "height": 279.4,
-          "normX": 0.659,
-          "normY": 0.3758,
-          "normWidth": 0.1755,
-          "normHeight": 0.2794
+          "x": 948.5,
+          "y": 378.6,
+          "width": 252.2,
+          "height": 278.8,
+          "normX": 0.6587,
+          "normY": 0.3786,
+          "normWidth": 0.1751,
+          "normHeight": 0.2788
         }
       },
       "id": 19,
-      "durationMs": 3882
+      "durationMs": 3903
     }
   ]
 }

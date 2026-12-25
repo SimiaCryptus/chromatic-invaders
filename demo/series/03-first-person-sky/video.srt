@@ -1,20 +1,20 @@
 1
-00:00:04,721 --> 00:00:12,001
+00:00:05,019 --> 00:00:12,379
 Press V or click the View button at any moment to drop onto the planet surface in First-Person Rotating-Sky View.
 
 2
-00:00:12,467 --> 00:00:22,467
+00:00:12,838 --> 00:00:22,998
 As you orbit around the planet, the entire starfield, meridian sky grid, approaching invader shells, and gravitational lensing rings rotate smoothly overhead.
 
 3
-00:00:23,097 --> 00:00:31,577
+00:00:24,122 --> 00:00:32,602
 A compact 360-degree polar mini-radar in the lower right keeps track of rear-hemisphere threats so you are never blindsided.
 
 4
-00:00:32,191 --> 00:00:41,071
+00:00:33,672 --> 00:00:42,392
 Want pure retro nostalgia? Switch to Classic Arcade mode for a flat horizontal formation with the same live colors, audio, and deflectors.
 
 5
-00:00:41,655 --> 00:00:49,735
+00:00:43,361 --> 00:00:51,441
 Whether you command from orbit, defend beneath the rotating sky, or play Classic mode, the simulation stays seamlessly unified.
 
