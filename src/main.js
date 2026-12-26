@@ -634,3 +634,92 @@ window.__CHROMATIC_INVADERS__ = {
   setView: (v) => state.setView(v),
   setMode: (m) => state.setMode(m),
 };
+
+// Standardized read-only playtest observation adapter (visible state only; no cheating)
+window.__cognotikPlaytest = Object.freeze({
+  version: 1,
+  gameId: 'chromatic-invaders',
+  getConfig() {
+    const diffId = state.difficulty?.id || difficultySync.get();
+    const params = new URLSearchParams();
+    if (diffId && diffId !== 'grade-10') params.set('difficulty', diffId);
+    if (state.mode && state.mode !== 'planetary') params.set('mode', state.mode);
+    if (state.levelNumber && state.levelNumber !== 1)
+      params.set('level', String(state.levelNumber));
+    const seed = new URLSearchParams(window.location.search).get('seed');
+    if (seed) params.set('seed', seed);
+    const qs = params.toString();
+    const cfg = state.difficulty || {};
+    return {
+      difficultyId: diffId,
+      levelOrMode: `${state.mode}-W${state.levelNumber}`,
+      seed: seed || undefined,
+      params: {
+        startingLives: cfg.startingLives,
+        marchSpeedScale: cfg.marchSpeedScale,
+        enemyFireRateScale: cfg.enemyFireRateScale,
+        enemyBoltSpeedScale: cfg.enemyBoltSpeedScale,
+        tangentialFactor: cfg.tangentialFactor,
+        maxSpread: cfg.maxSpread,
+        deflectorStrengthScale: cfg.deflectorStrengthScale,
+        aimGuide: cfg.aimGuide,
+      },
+      shareUrl: qs ? `../../index.html?${qs}` : '../../index.html',
+    };
+  },
+  getPhase() {
+    if (state.phase === 'stage-clear') return 'won';
+    if (state.phase === 'gameover') return 'lost';
+    if (state.phase === 'paused') return 'paused';
+    if (state.phase === 'title') return 'title';
+    return 'playing';
+  },
+  getMetrics() {
+    const allInvaders = state.formation?.invaders || [];
+    const totalInvaders = allInvaders.length;
+    const remaining = allInvaders.filter((i) => i.alive).length;
+    const progress = totalInvaders > 0 ? (totalInvaders - remaining) / totalInvaders : 0;
+    const startLives = state.difficulty?.startingLives ?? 3;
+    return {
+      score: state.score,
+      elapsedMs: Math.round((state.time || 0) * 1000),
+      lives: state.lives,
+      moves: state.stats?.shotsFired ?? 0,
+      progress: Math.max(0, Math.min(1, progress)),
+      mistakes: Math.max(0, startLives - state.lives),
+      custom: {
+        level: state.levelNumber,
+        invadersRemaining: remaining,
+        combo: state.combo,
+        shieldActive: Boolean(state.ship?.shieldActive),
+      },
+    };
+  },
+  getVisibleState() {
+    const rect = canvas.getBoundingClientRect();
+    return {
+      mode: state.mode,
+      view: state.view,
+      canvasRect: { x: rect.left, y: rect.top, width: rect.width, height: rect.height },
+      ship: {
+        theta: state.ship.theta,
+        omega: state.ship.omega,
+        x: state.ship.x,
+        y: state.ship.y,
+        shieldActive: Boolean(state.ship.shieldActive),
+      },
+      invaders: (state.formation?.invaders || [])
+        .filter((i) => i.alive)
+        .map((i) => ({ theta: i.theta, r: i.r, x: i.x, y: i.y, type: i.type })),
+      enemyBolts: (state.enemyBolts || []).map((b) => ({
+        theta: Math.atan2(b.y, b.x),
+        r: Math.hypot(b.x, b.y),
+        x: b.x,
+        y: b.y,
+        vx: b.vx,
+        vy: b.vy,
+      })),
+      drops: (state.drops || []).map((d) => ({ x: d.x, y: d.y })),
+    };
+  },
+});
